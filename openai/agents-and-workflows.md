@@ -2,7 +2,7 @@
 
 - **原课程**：OpenAI Academy《Agents and Workflows》
 - **原文**：[academy.openai.com/home/courses/agents-and-workflows-y0qoc](https://academy.openai.com/home/courses/agents-and-workflows-y0qoc)
-- **时长**：约 90 分钟（25 课，6 个模块＋结课考核）；级别：中级；自学进度，进度自动保存
+- **时长**：约 90 分钟（17 课＋总结，6 个模块；另有结课测评）；级别：中级；自学进度，进度自动保存
 - **适合谁**：想把多步骤任务交给 ChatGPT 智能体、并对结果负责的人
 - **状态**：🚧 翻译中（第 1.1、1.2 课已完成）
 
@@ -17,41 +17,38 @@
 
 ## 课程目录
 
+> 目录口径：2026-11-29 在源站学习页逐项复核（17 节编号课＋Recap 总结；结课测评为同路径下的独立课程，不计入课时）。本站早前按 25 课口径整理的目录有误，已按复核结果更正。
+
 **模块 1 从提问到派活（From Asking to Assigning Work）**
 1. [1.1 欢迎来到智能体与工作流](openai/welcome-agents-workflows.md) ✅
 2. [1.2 你的智能体将构建什么](openai/what-your-agent-will-build.md) ✅
-3. 1.3 智能体如何工作 ⬜
-4. 1.4 看 ChatGPT Work 实战演示 ⬜
-5. 1.5 什么样的工作流才算好 ⬜
-6. 1.6 测验：从提问到派活 ⬜
 
-**模块 2 给智能体一份清楚的工作（Give the Agent a Clear Job）**
-7. 2.1 给智能体一份清楚的工作 ⬜
-8. 2.2 智能体需要完整的来龙去脉 ⬜
-9. 2.3 智能体需要一份出色的简报 ⬜
-10. 2.4 动手试：给智能体一份清楚的工作 ⬜
-11. 2.5 测验：给智能体一份清楚的工作 ⬜
+**模块 2 给智能体一份明确的工作（Give the Agent a Clear Job）**
+3. 2.1 从提问到给智能体派活 ⬜
+4. 2.2 智能体做好工作需要什么 ⬜
+5. 2.3 从一个工作流开始 ⬜
 
-**模块 3 补上下文并做出第一稿（Add Context and Create Your First Draft）**
-12. 3.1 补上智能体需要的上下文 ⬜
-13. 3.2 做出第一稿 ⬜
-14. 3.3 动手试：补上下文并做出第一稿 ⬜
-15. 3.4 测验：补上下文并做出第一稿 ⬜
+**模块 3 添加上下文并创建初稿（Add Context and Create Your First Draft）**
+6. 3.1 认识 ChatGPT Work ⬜
+7. 3.2 创建项目并提供上下文 ⬜
+8. 3.3 指挥智能体完成工作 ⬜
+9. 3.4 审查成果 ⬜
 
 **模块 4 改进并分享工作流（Improve and Share the Workflow）**
-16. 4.1 审核草稿 ⬜
-17. 4.2 改进草稿 ⬜
-18. 4.3 分享你的工作流 ⬜
-19. 4.4 动手试：改进并分享工作流 ⬜
-20. 4.5 测验：改进并分享工作流 ⬜
+10. 4.1 改进工作流 ⬜
+11. 4.2 打包并复用工作流 ⬜
+12. 4.3 选择你的下一个工作流 ⬜
 
 **模块 5 把 ChatGPT Work 用得更深（Getting More out of ChatGPT Work）**
-21. 5.1 如何把 ChatGPT Work 用得更好 ⬜
-22. 5.2 跨工具使用 ChatGPT Work ⬜
-23. 5.3 测验：把 ChatGPT Work 用得更深 ⬜
+13. 5.1 插件 ⬜
+14. 5.2 技能 ⬜
+15. 5.3 定时任务 ⬜
+16. 5.4 选择合适的 Work 能力 ⬜
 
 **模块 6 负责任地使用（Responsible Use）**
-24. 6.1 负责任地使用 ⬜
-25. 6.2 测验：负责任地使用 ⬜
+17. 6.1 负责任地使用智能体 ⬜
 
-其后是结课考核（Agents and Workflows Assessment，通过后发课程完成徽章）。
+**Recap**
+18. 总结与反馈 ⬜
+
+其后是结课测评（Agents and Workflows Assessment，通过后发课程完成徽章），为同学习路径下的独立课程，不计入上面 17 课。
