@@ -1,6 +1,6 @@
 # 欢迎来到智能体与工作流（1.1 Welcome to Agents and Workflows）
 
-- **原课程**：OpenAI Academy《Agents and Workflows》第 1.1 课（共 25 课）
+- **原课程**：OpenAI Academy《Agents and Workflows》第 1.1 课（共 17 节编号课＋总结）
 - **原文**：[academy.openai.com — Agents and Workflows](https://academy.openai.com/home/courses/agents-and-workflows-y0qoc)
 - **配套视频**：导学视频约 1 分钟（讲者 Lois，OpenAI 首席培训师）；另有一段约 3 分钟的 ChatGPT Work 演示
 - **本课时长**：约 5 分钟（含演示）

@@ -117,6 +117,28 @@
 | Claude 与 Amazon Bedrock（Claude with Amazon Bedrock） | 65 | 8 | 8 小时 | 未收录 |
 | Claude 与 Google Cloud（Claude on Google Cloud） | 66 | 9 | 8.5 小时 | 未收录 |
 
+## 三、合作伙伴站点：Anthropic Partner Academy（Skilljar）
+
+独立于上面两站的第三个来源：Anthropic 面向合作伙伴的学院（anthropic-partners.skilljar.com），2026-11-30 收录其《Claude FDE》学习路径。因与 Claude Academy 多门课程同名同源（版本与课时口径略有差异），**不并入上方 44 门总账**，单独列示。
+
+**《Claude Forward Deployed Engineer》学习路径**（约 9.5 小时；免费，但注册需 Skilljar 账号、面向 Claude Partner Network 成员）
+
+| 分组 | 课程 | 子课时 | 时长 | 备注 |
+|---|---|---|---|---|
+| 基础 | AI 的能力与局限（AI Capabilities and Limitations） | 13 | 约 60 分钟 | 与 Claude Academy 同名课同源 |
+| 基础 | AI 熟练度·开发者（AI Fluency for Builders） | 10 | 约 45 分钟 | 同上 |
+| 基础 | Claude 平台与模型基础（Claude Platform & Model Foundations） | 未公开 | 约 60 分钟 | 公开页无课时清单，注册后可见 |
+| 基础 | 如何选 Claude 模型（Choosing the Right Claude Model） | 教程（6 节） | 约 10 分钟 | Claude Academy 站外教程 |
+| 构建类 | Claude Platform 101 | 14（＋1 测验） | 约 90 分钟 | 课时口径与 Claude Academy 版（13）不同 |
+| 构建类 | Claude Code 101 | 12 | 约 60 分钟 | |
+| 构建类 | Claude Code 实战（Claude Code in Action） | 9 | 约 60 分钟 | |
+| 构建类 | MCP 简介（Introduction to Model Context Protocol） | 16 | 约 60 分钟 | 课时口径与 Claude Academy 版（10）不同 |
+| 构建类 | 代理技能简介（Introduction to Agent Skills） | 5（公开条目） | 约 30 分钟 | 细化课时注册后可见 |
+| 交付试点类 | 交付方法论（Delivery Methodology） | 7（公开条目） | 约 40 分钟 | FDE 专属课 |
+| 交付试点类 | 推动企业采用 Claude（Driving Enterprise Adoption of Claude） | 14 | 约 60 分钟 | FDE 专属课 |
+
+公开口径合计：11 个条目，约 100 个可见课时。路径定位是为 Claude Certified Developer - Foundations 认证考试做准备；本站对这条路径的讲解见 [FDE 工作模式](#/fde)。
+
 ## 更正说明
 
 - 《智能体与工作流》本站早前按 25 课口径整理了课程目录。2026-11-29 在源站学习页逐项复核后确认：该课为 **17 节编号课＋1 项总结**（另有独立结课测评），模块与前两课标题与本站已译内容一致。课程页目录已按复核结果更正，翻译进度按 2/17 计算。

@@ -1,6 +1,6 @@
 # 你的智能体将构建什么（1.2 What Your Agent Will Build）
 
-- **原课程**：OpenAI Academy《Agents and Workflows》第 1.2 课（共 25 课）
+- **原课程**：OpenAI Academy《Agents and Workflows》第 1.2 课（共 17 节编号课＋总结）
 - **原文**：[academy.openai.com — Agents and Workflows](https://academy.openai.com/home/courses/agents-and-workflows-y0qoc)
 - **本课形式**：图文课，含两张示意图；本课页内没有视频、没有测验、没有示例提示词
 - **翻译日期**：2026-11-27
@@ -43,4 +43,4 @@
 
 ## 下一课
 
-1.3《智能体如何工作》（How Agents Work）。
+2.1《从提问到给智能体派活》。
