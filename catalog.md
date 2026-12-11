@@ -139,6 +139,34 @@
 
 公开口径合计：11 个条目，约 100 个可见课时。路径定位是为 Claude Certified Developer - Foundations 认证考试做准备；本站对这条路径的讲解见 [FDE 工作模式](#/fde)。
 
+## 四、Palantir 官方学习平台：Palantir Learn（FDE 技术栈）
+
+FDE 模式的源头厂商 Palantir 的官方学习站点（[learn.palantir.com](https://learn.palantir.com/)），2026-12-11 收录目录。因非 OpenAI / Anthropic 课程，**不并入上方 44 门总账**，单独列示。
+
+Palantir 公开站没有直接命名为「FDE」的独立课程（FDE 在 Palantir 内部是岗位角色而非产品名），其官方课程与认证围绕 **Foundry + AIP** 平台按 FDE 现场交付所需的技术角色拆分；课程本身免费开放，实操环境需 Foundry / AIP 开发者层（Developer Tier）或企业/合作伙伴环境，官方认证考试需通过企业或合作伙伴获取考试访问码（Access Code）。
+
+### 学习路径（按角色与平台架构划分）
+
+| 分组 | 路径 / 代表条目 | 核心覆盖范围 | 备注 |
+|---|---|---|---|
+| 入门与基础 | Introduction to Foundry & AIP for Enterprise Organizations | Foundry 与 AIP 的数据管理理念与核心架构概览 | 公开免费，入门必看 |
+| 入门与基础 | Foundry Aware | 面向新构建者与管理员的基础认证前置路径 | 对应基础级考试 |
+| 数据层（South of the Ontology） | Data Engineer 路径 | 数据接入、批/流式管道（Pipeline Builder、Code Repositories / PySpark）与 Ontology 对象构建 | 对应 Associate / Specialist 认证 |
+| 应用层（North of the Ontology） | Application Developer 路径 | 基于 Ontology 构建业务应用、操作流与分析看板（Workshop、Slate、Quiver） | 对应 Associate / Specialist 认证 |
+| AI / AIP 层（AIP Across the Platform） | AI Engineer 路径（含 *Speedrun: Your First AIP Workflow* 等） | AIP Logic、AIP Agent Studio、AIP Evals 与 LLM 工作流集成 | 对应 Associate / Specialist 认证 |
+| 其他角色路径 | Data Scientist / Frontend Developer / Data Analyst | 分别对应建模分析、前端定制开发、业务数据分析 | 与上述三条主干并行 |
+
+### 认证体系与产品延伸
+
+| 类别 | 条目 | 说明 |
+|---|---|---|
+| 基础认证 | Foundry Aware | 入门级限时选择题考试 |
+| Level 1 认证 | Associate（Data Engineer / Application Developer / AI Engineer） | 角色向限时开卷选择题，验证概念与平台操作理解 |
+| Level 2 认证 | Specialist（Data Engineer / Application Developer / AI Engineer） | 在真实 Foundry / AIP 环境内完成搭建与部署的实操考试 |
+| 官方文档延伸 | AI FDE（AI Forward Deployed Engineer） | Palantir Foundry 内置的交互式 AI 代理文档，覆盖数据集成、Ontology 编辑、Functions、治理与 OSDK React 等模式 |
+
+本站对 Palantir FDE 角色模型（Dev / Delta / Echo）及工作循环的整理见 [FDE 工作模式](#/fde)。
+
 ## 更正说明
 
 - 《智能体与工作流》本站早前按 25 课口径整理了课程目录。2026-11-29 在源站学习页逐项复核后确认：该课为 **17 节编号课＋1 项总结**（另有独立结课测评），模块与前两课标题与本站已译内容一致。课程页目录已按复核结果更正，翻译进度按 2/17 计算。
