@@ -130,11 +130,10 @@ footer a:hover{color:var(--ink)}
 <div class="nav"><div class="nav-in">
 <a class="logo" href="#/">智馗<em> · AI 咨询与交付</em></a>
 <a class="link" data-nav="home" href="#/">首页</a>
-<a class="link" data-nav="fde" href="#/fde/playbook">五场景</a>
+<a class="link" data-nav="fde" href="#/fde/playbook">场景交付</a>
 <a class="link" data-nav="fde" href="#/fde">交付方法</a>
-<a class="link" data-nav="openai" href="#/openai">OpenAI</a>
-<a class="link" data-nav="anthropic" href="#/anthropic">Anthropic</a>
-<a class="link" data-nav="catalog" href="#/catalog">源站清单</a>
+<a class="link" data-nav="tech" href="#/tech">技术研习</a>
+<a class="link" data-nav="catalog" href="#/catalog">官方课程</a>
 <a class="link hideS" data-nav="guide" href="#/guide">规范</a>
 <a class="link hideS" data-nav="glossary" href="#/glossary">术语</a>
 <div class="right"><a class="link hideS" href="https://github.com/fearchen/fearchen.github.io" target="_blank" rel="noopener">GitHub</a><a class="btn" href="#/fde/playbook">五场景工作卡</a></div>
@@ -145,7 +144,7 @@ footer a:hover{color:var(--ink)}
 <footer><div class="cols">
 <div><b>智馗 · 信息化运维的 AI 咨询与交付</b><br>咨询定方向，驻场保落地，持续运维保长效。<br>站内课程译文为非官方翻译笔记，仅供学习交流；官方课程内容版权归原作者及所属机构所有，译文与原文不一致时以原文为准。</div>
 <div><b>官方知识源</b><br><a href="https://learn.palantir.com/" target="_blank" rel="noopener">Palantir Learn</a><br><a href="https://academy.claude.com/" target="_blank" rel="noopener">Claude Academy</a> / <a href="https://anthropic-partners.skilljar.com/path/claude-fde" target="_blank" rel="noopener">Anthropic FDE</a><br><a href="https://academy.openai.com/" target="_blank" rel="noopener">OpenAI Academy</a></div>
-<div><b>本站</b><br><a href="#/fde/playbook">五场景工作卡</a><br><a href="#/fde">交付方法：FDE 专题</a><br><a href="#/catalog">源站清单</a><br><a href="#/guide">翻译规范</a> · <a href="#/glossary">术语表</a><br><a href="https://fearchen.github.io/blog/">原博客（运维笔记）</a></div>
+<div><b>本站方向</b><br><a href="#/fde/playbook">场景交付</a><br><a href="#/fde">交付方法：FDE 专题</a><br><a href="#/tech">技术研习</a><br><a href="#/catalog">官方课程与源站清单</a><br><a href="#/guide">翻译规范</a> · <a href="#/glossary">术语表</a><br><a href="https://fearchen.github.io/blog/">原博客（运维笔记）</a></div>
 </div></footer>
 
 <script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
@@ -282,17 +281,10 @@ function home(){
     ["anthropic",allCourses("anthropic").filter(function(c){return c.slug==="claude-code-in-action"})[0]],
     ["openai",allCourses("openai").filter(function(c){return c.slug==="agents-and-workflows"})[0]]
   ];
-  var h='<div class="hero"><span class="kicker">智馗</span><h1>信息化运维的 <span class="hl">AI</span> 咨询与交付</h1><p>系统出事，靠人盯、靠经验、靠半夜爬起来查日志——这是大多数单位信息化运维的现状。bug、漏洞、数据库死锁、半夜的告警，靠人肉盯防终有漏网。我们先诊断场景、规划路径，再以驻场方式把智能体、知识库和自动化工作流建到你的系统里，本地部署、数据不出内网。每一个场景都以可验收的结果交付——不卖报告，不卖概念，只对运维结果负责。</p><div class="hero-cta"><a class="btn" href="#/fde/playbook">看五场景工作卡</a><a class="btn btn-ghost" href="#/fde/model">交付方法：FDE</a><a class="btn btn-ghost" href="#tree" onclick="var el=document.getElementById(\'tree\');if(el){el.scrollIntoView({behavior:\'smooth\'});return false;}">能力底座</a></div><div class="stats"><div class="stat"><b>5</b><span>真实场景工作卡</span></div><div class="stat"><b>3</b><span>条服务线</span></div><div class="stat"><b>内网</b><span>本地部署 · 数据不出内网</span></div><div class="stat"><b>3</b><span>官方知识源支撑</span></div></div></div>';
+  var h='<div class="hero"><span class="kicker">智馗 · 边学习，边展示</span><h1>信息化运维的 <span class="hl">AI</span> 咨询与交付</h1><p>这是智馗的学习与展示站：围绕信息化运维的 AI 咨询与交付，边学习、边把知识点摆出来——真实场景工作卡、FDE 交付方法、技术研习笔记与官方课程精译。咨询定方向，驻场保落地，持续运维保长效；方法从现场来，知识往现场去。</p><div class="hero-cta"><a class="btn" href="#/fde/playbook">场景交付</a><a class="btn btn-ghost" href="#/fde/model">交付方法</a><a class="btn btn-ghost" href="#/tech">技术研习</a><a class="btn btn-ghost" href="#/catalog">官方课程</a></div><div class="stats"><div class="stat"><b>4</b><span>个方向</span></div><div class="stat"><b>5</b><span>真实场景工作卡</span></div><div class="stat"><b>内网</b><span>本地部署 · 数据不出内网</span></div><div class="stat"><b>3</b><span>官方知识源</span></div></div></div>';
 
   h+='<div class="wrap">';
-  h+='<div class="sec-head"><div><div class="sec-title">三条服务线</div><div class="sec-sub">咨询定方向，驻场保落地，持续运维保长效</div></div></div>';
-  h+='<div class="grid-3">';
-  h+='<div class="card"><div class="brand">服务线一 · 咨询</div><h3>运维诊断与场景规划</h3><p>嵌进现场看真实系统与数据，把运维痛点收敛成可衡量的场景与试点范围，先算清值不值得做、从哪下手。</p><div class="meta"><span>定题 · 范围 · 验收口径</span></div></div>';
-  h+='<div class="card"><div class="brand">服务线二 · 交付</div><h3>FDE 式驻场交付</h3><p>以驻场方式把智能体、知识库与自动化工作流建到你的系统里，本地部署、数据不出内网，按可验收的结果交付。</p><div class="meta"><span>构建 · 联调 · 上线见效</span></div></div>';
-  h+='<div class="card"><div class="brand">服务线三 · 长效</div><h3>持续运维与优化</h3><p>上线后陪跑优化：告警分级、处置复盘、知识库更新、评测防退化，让系统越用越稳。</p><div class="meta"><span>陪跑 · 复盘 · 回流沉淀</span></div></div>';
-  h+='</div>';
-
-  h+='<div class="sec-head"><div><div class="sec-title">五场景工作卡</div><div class="sec-sub">来自医院数据中心与安全集成项目的真实场景，每张卡含问题定义、干系人、输入数据、构建物与验收口径</div></div></div>';
+  h+='<div class="sec-head"><div><div class="sec-title">方向一 · 场景交付</div><div class="sec-sub">来自医院数据中心与安全集成项目的真实场景，每张卡含问题定义、干系人、输入数据、构建物与验收口径</div></div></div>';
   h+='<div class="grid">';
   h+='<a class="card" href="#/fde/playbook"><div class="brand">场景一</div><h3>OA 审批自动下发</h3><p>审批通过自动下发零信任与堡垒机权限，有效期与应用范围受控，不再靠人手工开通。</p><div class="meta"><span>审批 → 集成平台 → 权限下发</span><span class="pill orig">原创</span></div></a>';
   h+='<a class="card" href="#/fde/playbook"><div class="brand">场景二</div><h3>运维访问审计</h3><p>谁、何时、能登哪些资产、实际登了哪些、在服务器上做了什么，全程可查可追溯。</p><div class="meta"><span>堡垒机 × 日志审计</span><span class="pill orig">原创</span></div></a>';
@@ -301,17 +293,24 @@ function home(){
   h+='<a class="card" href="#/fde/playbook"><div class="brand">场景五</div><h3>跨境访问核查</h3><p>跨境访问流量监测与核查，异常访问可定位、可追溯。</p><div class="meta"><span>流量监测 · 核查追溯</span><span class="pill orig">原创</span></div></a>';
   h+='</div>';
 
-  h+='<div class="sec-head"><div><div class="sec-title">交付方法：FDE 前线部署</div><div class="sec-sub">FDE 是智馗的交付方法——嵌进客户组织，在真实系统上构建，对一个业务结果负责</div></div></div>';
+  h+='<div class="sec-head"><div><div class="sec-title">方向二 · 交付方法</div><div class="sec-sub">FDE（前线部署工程师）是智馗的交付方法——嵌进客户组织，在真实系统上构建，对一个业务结果负责</div></div></div>';
   h+=fdePageCards();
-
-  h+='<div class="sec-head" id="tree"><div><div class="sec-title">能力底座：FDE 能力树</div><div class="sec-sub">按「Echo 定题推动 + Delta 现场构建」拆解，每条支线直接挂接站内方法论与三家官方核心课</div></div><div class="filters"><button class="ftab'+(activeRole==="all"?" on":"")+'" data-role="all">全部（4 支线）</button><button class="ftab'+(activeRole==="echo"?" on":"")+'" data-role="echo">Echo · 定题与推动</button><button class="ftab'+(activeRole==="delta"?" on":"")+'" data-role="delta">Delta · 现场构建</button></div></div>';
+  h+='<div class="cat-title">FDE 能力树（Echo 定题推动 + Delta 现场构建）</div>';
+  h+='<div class="filters" style="margin-bottom:14px"><button class="ftab'+(activeRole==="all"?" on":"")+'" data-role="all">全部（4 支线）</button><button class="ftab'+(activeRole==="echo"?" on":"")+'" data-role="echo">Echo · 定题与推动</button><button class="ftab'+(activeRole==="delta"?" on":"")+'" data-role="delta">Delta · 现场构建</button></div>';
   h+='<div class="loop"><span class="step"><i>01</i> 嵌入</span><span class="arr">→</span><span class="step"><i>02</i> 定题（Echo）</span><span class="arr">→</span><span class="step"><i>03</i> 构建（Delta）</span><span class="arr">→</span><span class="step"><i>04</i> 上线见效</span><span class="arr">→</span><span class="step"><i>05</i> 提炼回流</span></div>';
   h+='<div class="tree-grid" id="tree-grid">'+renderTreeCards(activeRole)+'</div>';
 
-  h+='<div class="sec-head"><div><div class="sec-title">正在精译的核心课</div><div class="sec-sub">优先攻克最贴近 Delta 现场交付与 Agent 工作流的官方课</div></div></div>';
-  h+='<div class="grid-2">'+doing.map(function(f){return card(f[0],f[1])}).join("")+'</div>';
+  h+='<div class="sec-head"><div><div class="sec-title">方向三 · 技术研习</div><div class="sec-sub">边学边记的学习现场：只记验证过的结论和真实的取舍，没跑通的标「研习中」</div></div></div>';
+  h+='<div class="grid-3">';
+  h+='<a class="card" href="#/tech"><div class="brand">研习笔记</div><h3>智能体应用架构</h3><p>通用模型 + RAG + MCP + Skill：现阶段不需要后训练，以及规则、审批、审计、评测四件配套。</p><div class="meta"><span>架构结论</span><span class="pill orig">原创</span></div></a>';
+  h+='<a class="card" href="#/tech"><div class="brand">研习中</div><h3>数据库故障智能诊断</h3><p>医院 HIS 数据库频繁死锁：确定性监控与规则告警在先，大模型只做解释与对话式健康检查。</p><div class="meta"><span>只读 · 白名单 · 人工批准</span><span class="pill doing">研习中</span></div></a>';
+  h+='<a class="card" href="#/tech"><div class="brand">研习中</div><h3>本地大模型部署与量化</h3><p>数据不出内网的硬约束下，DGX Spark 与昇腾 910B 双卡怎么选，W4A8 / W8A8 量化怎么核实。</p><div class="meta"><span>硬件选型 · 量化取舍</span><span class="pill doing">研习中</span></div></a>';
+  h+='</div>';
 
-  h+='<div class="sec-head"><div><div class="sec-title">三大官方知识源索引</div><div class="sec-sub">其余课程统一收录在各源站目录与全量清单，按需精读</div></div></div>';
+  h+='<div class="sec-head"><div><div class="sec-title">方向四 · 官方课程</div><div class="sec-sub">向官方体系学习，精译与清单即是学习路径的展示</div></div></div>';
+  h+='<div class="cat-title">正在精译的核心课</div>';
+  h+='<div class="grid-2">'+doing.map(function(f){return card(f[0],f[1])}).join("")+'</div>';
+  h+='<div class="cat-title">三大官方知识源索引</div>';
   h+='<div class="grid-3">';
   h+='<a class="card" href="#/openai"><div class="brand">OPENAI ACADEMY</div><h3>OpenAI 官方课程</h3><p>收录 14 门（原站 15 门，纯英文），覆盖智能体、范围界定、评估、RAG 与 Codex 规模化。</p><div class="meta"><span>235 子课时</span><span class="pill doing">1 门翻译中</span></div></a>';
   h+='<a class="card" href="#/anthropic"><div class="brand">CLAUDE ACADEMY & PARTNER FDE</div><h3>Anthropic 官方课程</h3><p>主站收录 10 门（原站 29 门），另收录 Partner Academy《Claude FDE》11 门专属路径。</p><div class="meta"><span>含 2 门 FDE 交付课</span><span class="pill doing">1 门翻译中</span></div></a>';
@@ -371,6 +370,7 @@ function crumbFor(path){
     var title=fp.length?fp[0].title:parts[1];
     return '<div class="crumb"><a href="#/">首页</a> / <a href="#/fde">FDE 专题</a> / '+title+'</div>';
   }
+  if(path==="tech") return '<div class="crumb"><a href="#/">首页</a> / 技术研习</div>';
   if(path==="catalog") return '<div class="crumb"><a href="#/">首页</a> / 源站清单</div>';
   if(path==="guide") return '<div class="crumb"><a href="#/">首页</a> / 翻译规范</div>';
   if(path==="glossary") return '<div class="crumb"><a href="#/">首页</a> / 术语表</div>';
