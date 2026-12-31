@@ -129,7 +129,7 @@ footer a:hover{color:var(--ink)}
 <body>
 <div class="nav"><div class="nav-in">
 <a class="logo" href="#/">智馗</a>
-<a class="link" data-nav="fde" href="#/fde/playbook">场景交付</a>
+<a class="link" data-nav="fde/playbook" href="#/fde/playbook">场景交付</a>
 <a class="link" data-nav="fde" href="#/fde">交付方法</a>
 <a class="link" data-nav="tech" href="#/tech">技术研习</a>
 <a class="link" data-nav="courses" href="#/courses">官方课程</a>
@@ -180,7 +180,7 @@ var FDE_TREE = [
       {src:"anthropic",srcLabel:"Anthropic",title:"MCP 简介与进阶主题（Model Context Protocol）",href:"https://academy.claude.com/courses",pill:["ext","官方课"]},
       {src:"anthropic",srcLabel:"Anthropic",title:"代理技能简介（Agent Skills）与子代理入门",href:"https://academy.claude.com/courses",pill:["ext","官方课"]},
       {src:"palantir",srcLabel:"Palantir",title:"Palantir Learn：Data Engineer / App Dev / AIP",href:"#/fde/resources",pill:["ext","目录已录"]},
-      {src:"site",srcLabel:"本站",title:"医院集成五场景联动架构（安全与网络底座）",href:"#/fde/playbook",pill:["orig","原创"]}
+      {src:"site",srcLabel:"本站",title:"智能运维五场景联动架构（安全与网络底座）",href:"#/fde/playbook",pill:["orig","原创"]}
     ]
   },
   {
@@ -199,7 +199,7 @@ var FDE_TREE = [
 
 var FDE_PAGES = [
   {slug:"model",brand:"FDE · 方法论",title:"方法论与角色模型",desc:"Palantir Dev / Delta / Echo 三角色分工、五步工作循环，以及 FDE 与售前、实施、运维、咨询的本质边界。",meta:"框架版 v0.2",pill:["orig","原创"]},
-  {slug:"playbook",brand:"FDE · 实战工作台",title:"集成商版 FDE 与五场景工作卡",desc:"映射到医院数据中心与安全集成项目：OA 审批自动下发、运维访问审计、安全事件处置、漏洞闭环、跨境核查。",meta:"5 张场景卡",pill:["orig","原创"]},
+  {slug:"playbook",brand:"FDE · 实战工作台",title:"集成商版 FDE 与五场景工作卡",desc:"映射到数据中心与安全集成通用场景：OA 审批自动下发、运维访问审计、安全事件处置、漏洞闭环、跨境核查。",meta:"5 张场景卡",pill:["orig","原创"]},
   {slug:"resources",brand:"FDE · 官方对照",title:"三家官方 FDE 学习资源对照",desc:"Anthropic《Claude FDE》11 门路径、Palantir Learn 角色路径与认证体系、OpenAI Academy 对口课程。",meta:"3 大知识源",pill:["ext","已收录"]}
 ];
 
@@ -277,7 +277,7 @@ function home(){
   var h='<div class="hero"><span class="kicker">智馗 · 边学习，边展示</span><h1>信息化运维的 <span class="hl">AI</span> 咨询与交付</h1><p>这是智馗的学习与展示站：围绕信息化运维的 AI 咨询与交付，边学习、边把知识点摆出来——真实场景工作卡、FDE 交付方法、技术研习笔记与值得关注的官方课程。咨询定方向，驻场保落地，持续运维保长效；方法从现场来，知识往现场去。</p><div class="hero-cta"><a class="btn" href="#/fde/playbook">场景交付</a><a class="btn btn-ghost" href="#/fde/model">交付方法</a><a class="btn btn-ghost" href="#/tech">技术研习</a><a class="btn btn-ghost" href="#/courses">官方课程</a></div><div class="stats"><div class="stat"><b>4</b><span>个方向</span></div><div class="stat"><b>5</b><span>真实场景工作卡</span></div><div class="stat"><b>内网</b><span>本地部署 · 数据不出内网</span></div><div class="stat"><b>3</b><span>官方知识源</span></div></div></div>';
 
   h+='<div class="wrap">';
-  h+='<div class="sec-head"><div><div class="sec-title">方向一 · 场景交付</div><div class="sec-sub">来自医院数据中心与安全集成项目的真实场景，每张卡含问题定义、干系人、输入数据、构建物与验收口径</div></div></div>';
+  h+='<div class="sec-head"><div><div class="sec-title">方向一 · 场景交付</div><div class="sec-sub">面向数据中心与安全集成的通用运维场景，每张卡含问题定义、干系人、输入数据、构建物、AI 边界与验收口径</div></div></div>';
   h+='<div class="grid">';
   h+='<a class="card" href="#/fde/playbook"><div class="brand">场景一</div><h3>OA 审批自动下发</h3><p>审批通过自动下发零信任与堡垒机权限，有效期与应用范围受控，不再靠人手工开通。</p><div class="meta"><span>审批 → 集成平台 → 权限下发</span><span class="pill orig">原创</span></div></a>';
   h+='<a class="card" href="#/fde/playbook"><div class="brand">场景二</div><h3>运维访问审计</h3><p>谁、何时、能登哪些资产、实际登了哪些、在服务器上做了什么，全程可查可追溯。</p><div class="meta"><span>堡垒机 × 日志审计</span><span class="pill orig">原创</span></div></a>';
@@ -296,7 +296,7 @@ function home(){
   h+='<div class="sec-head"><div><div class="sec-title">方向三 · 技术研习</div><div class="sec-sub">边学边记的学习现场：只记验证过的结论和真实的取舍，没跑通的标「研习中」</div></div></div>';
   h+='<div class="grid-3">';
   h+='<a class="card" href="#/tech"><div class="brand">研习笔记</div><h3>智能体应用架构</h3><p>通用模型 + RAG + MCP + Skill：现阶段不需要后训练，以及规则、审批、审计、评测四件配套。</p><div class="meta"><span>架构结论</span><span class="pill orig">原创</span></div></a>';
-  h+='<a class="card" href="#/tech"><div class="brand">研习中</div><h3>数据库故障智能诊断</h3><p>医院 HIS 数据库频繁死锁：确定性监控与规则告警在先，大模型只做解释与对话式健康检查。</p><div class="meta"><span>只读 · 白名单 · 人工批准</span><span class="pill doing">研习中</span></div></a>';
+  h+='<a class="card" href="#/tech"><div class="brand">研习中</div><h3>数据库故障智能诊断</h3><p>核心业务数据库（如 Oracle 11g）频繁死锁：确定性监控与规则告警在先，大模型只做解释与对话式健康检查。</p><div class="meta"><span>只读 · 白名单 · 人工批准</span><span class="pill doing">研习中</span></div></a>';
   h+='<a class="card" href="#/tech"><div class="brand">研习中</div><h3>本地大模型部署与量化</h3><p>数据不出内网的硬约束下，DGX Spark 与昇腾 910B 双卡怎么选，W4A8 / W8A8 量化怎么核实。</p><div class="meta"><span>硬件选型 · 量化取舍</span><span class="pill doing">研习中</span></div></a>';
   h+='</div>';
 
@@ -376,7 +376,10 @@ function render(){
   if(path==="tree") path="";
   document.querySelectorAll(".nav a.link[data-nav]").forEach(function(el){
     var k=el.getAttribute("data-nav");
-    var on = (k==="home" && path==="") || (k!=="home" && (path===k || path.indexOf(k+"/")===0));
+    var on = (k==="home" && path==="")
+      || (k==="fde/playbook" && path==="fde/playbook")
+      || (k==="fde" && (path==="fde" || (path.indexOf("fde/")===0 && path!=="fde/playbook")))
+      || (k!=="home" && k!=="fde" && k!=="fde/playbook" && (path===k || path.indexOf(k+"/")===0));
     el.classList.toggle("on", on);
   });
   window.scrollTo(0,0);
