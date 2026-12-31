@@ -14,11 +14,9 @@ a{color:inherit;text-decoration:none}
 .nav{position:sticky;top:0;background:rgba(250,249,246,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:20}
 .nav-in{max-width:1120px;margin:0 auto;padding:14px 24px;display:flex;align-items:center;gap:24px}
 .logo{font-weight:800;font-size:18px;letter-spacing:-.02em;white-space:nowrap}
-.logo em{font-style:normal;color:var(--accent)}
 .nav a.link{color:var(--muted);font-size:14px;white-space:nowrap}
 .nav a.link:hover{color:var(--ink)}
 .nav a.link.on{color:var(--ink);font-weight:600}
-.nav .right{margin-left:auto;display:flex;gap:16px;align-items:center}
 .btn{background:var(--ink);color:#fff;padding:8px 16px;border-radius:999px;font-size:14px;font-weight:500;display:inline-flex;align-items:center;gap:6px;transition:.15s;white-space:nowrap}
 .btn:hover{opacity:.88}
 .btn-ghost{background:var(--card);color:var(--ink);border:1px solid #DDD6C8}
@@ -77,7 +75,6 @@ a{color:inherit;text-decoration:none}
 
 /* Standard Cards */
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:18px}
-.grid-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
 .grid-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
 .card{display:block;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 24px;transition:.2s}
 a.card:hover{transform:translateY(-3px);box-shadow:0 14px 34px rgba(28,27,26,.09);border-color:#E2DCD0}
@@ -86,13 +83,9 @@ a.card:hover{transform:translateY(-3px);box-shadow:0 14px 34px rgba(28,27,26,.09
 .card p{font-size:14px;color:var(--muted);min-height:42px}
 .meta{display:flex;gap:8px;align-items:center;margin-top:16px;font-size:13px;color:var(--faint)}
 .pill{margin-left:auto;font-size:11.5px;font-weight:600;padding:2px 9px;border-radius:999px;white-space:nowrap;flex-shrink:0}
-.done{background:#E5F4EA;color:#177245}
 .doing{background:var(--accent-bg);color:var(--accent)}
-.todo{background:#F0EEE9;color:var(--faint)}
 .orig{background:#1C1B1A;color:#fff}
 .ext{background:#EAEFF7;color:#274B80}
-.bar{height:6px;background:#F0EEE9;border-radius:99px;margin-top:14px;overflow:hidden}
-.bar i{display:block;height:100%;background:var(--accent);border-radius:99px}
 
 /* Subpages & Markdown */
 .page-head{max-width:1120px;margin:0 auto;padding:48px 24px 0}
@@ -122,8 +115,8 @@ footer{max-width:1120px;margin:0 auto;padding:48px 24px 60px;color:var(--faint);
 footer .cols{display:flex;gap:40px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:28px}
 footer b{color:var(--muted)}
 footer a:hover{color:var(--ink)}
-@media(max-width:860px){.tree-grid,.grid-2,.grid-3{grid-template-columns:1fr}}
-@media(max-width:640px){.hero h1{font-size:34px}.hero{padding-top:44px}.lesson{padding:28px 20px}.stats{gap:22px}.nav-in{gap:14px}.nav a.link.hideS{display:none}}
+@media(max-width:860px){.tree-grid,.grid-3{grid-template-columns:1fr}}
+@media(max-width:640px){.hero h1{font-size:34px}.hero{padding-top:44px}.lesson{padding:28px 20px}.stats{gap:22px}.nav-in{gap:14px}}
 </style>
 </head>
 <body>
@@ -133,15 +126,14 @@ footer a:hover{color:var(--ink)}
 <a class="link" data-nav="fde" href="#/fde">交付方法</a>
 <a class="link" data-nav="tech" href="#/tech">技术研习</a>
 <a class="link" data-nav="courses" href="#/courses">官方课程</a>
-
 </div></div>
 
 <main id="app"></main>
 
 <footer><div class="cols">
 <div><b>智馗 · 信息化运维的 AI 咨询与交付</b><br>咨询定方向，驻场保落地，持续运维保长效。<br>官方课程链接均指向原站，内容版权归原作者及所属机构所有。</div>
-<div><b>官方知识源</b><br><a href="https://learn.palantir.com/" target="_blank" rel="noopener">Palantir Learn</a><br><a href="https://academy.claude.com/" target="_blank" rel="noopener">Claude Academy</a> / <a href="https://anthropic-partners.skilljar.com/path/claude-fde" target="_blank" rel="noopener">Anthropic FDE</a><br><a href="https://academy.openai.com/" target="_blank" rel="noopener">OpenAI Academy</a></div>
-<div><b>本站方向</b><br><a href="#/fde/playbook">场景交付</a><br><a href="#/fde">交付方法：FDE 专题</a><br><a href="#/tech">技术研习</a><br><a href="#/courses">官方课程</a><br><a href="https://fearchen.github.io/blog/">原博客（运维笔记）</a><br><a href="https://github.com/fearchen/fearchen.github.io" target="_blank" rel="noopener">GitHub</a></div>
+<div><b>官方知识源</b><br><a href="https://learn.palantir.com/" target="_blank" rel="noopener noreferrer">Palantir Learn</a><br><a href="https://academy.claude.com/" target="_blank" rel="noopener noreferrer">Claude Academy</a> / <a href="https://anthropic-partners.skilljar.com/path/claude-fde" target="_blank" rel="noopener noreferrer">Anthropic FDE</a><br><a href="https://academy.openai.com/" target="_blank" rel="noopener noreferrer">OpenAI Academy</a></div>
+<div><b>本站方向</b><br><a href="#/fde/playbook">场景交付</a><br><a href="#/fde">交付方法：FDE 专题</a><br><a href="#/tech">技术研习</a><br><a href="#/courses">官方课程</a><br><a href="#/catalog">源站清单</a><br><a href="https://fearchen.github.io/blog/" target="_blank" rel="noopener noreferrer">原博客（运维笔记）</a><br><a href="https://github.com/fearchen/fearchen.github.io" target="_blank" rel="noopener noreferrer">GitHub</a></div>
 </div></footer>
 
 <script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
@@ -199,61 +191,11 @@ var FDE_TREE = [
 
 var FDE_PAGES = [
   {slug:"model",brand:"FDE · 方法论",title:"方法论与角色模型",desc:"Palantir Dev / Delta / Echo 三角色分工、五步工作循环，以及 FDE 与售前、实施、运维、咨询的本质边界。",meta:"框架版 v0.2",pill:["orig","原创"]},
-  {slug:"playbook",brand:"FDE · 实战工作台",title:"集成商版 FDE 与五场景工作卡",desc:"映射到数据中心与安全集成通用场景：OA 审批自动下发、运维访问审计、安全事件处置、漏洞闭环、跨境核查。",meta:"5 张场景卡",pill:["orig","原创"]},
+  {slug:"playbook",brand:"FDE · 实战工作台",title:"集成商版 FDE 与五场景工作卡",desc:"映射到数据中心与安全集成通用场景：五张工作卡、SLA 参考口径、非硬件交付物验收与脱敏评测集样例。",meta:"框架版 v0.4 · 5 张场景卡",pill:["orig","原创"]},
   {slug:"resources",brand:"FDE · 官方对照",title:"三家官方 FDE 学习资源对照",desc:"Anthropic《Claude FDE》11 门路径、Palantir Learn 角色路径与认证体系、OpenAI Academy 对口课程。",meta:"3 大知识源",pill:["ext","已收录"]}
 ];
 
-var CATALOG = {
-openai: { name:"OpenAI Academy", short:"OpenAI", home:"https://academy.openai.com/",
-  cats:[
-   {title:"在工作中应用 AI", courses:[
-    {slug:"ai-foundations",cn:"AI 基础",en:"AI Foundations",mins:"60–75 分钟",status:"todo",desc:"AI 基础知识、写清晰的提示词、补充上下文、审核输出、负责任地使用 AI。"},
-    {slug:"applied-ai-foundations",cn:"AI 应用基础",en:"Applied AI Foundations",mins:"75–90 分钟",status:"todo",desc:"把工作拆解为步骤，构建带有审核节点、可重复使用的工作流。"},
-    {slug:"agents-and-workflows",cn:"智能体与工作流",en:"Agents and Workflows",mins:"75–90 分钟",status:"doing",progress:12,desc:"把结构化任务委派给智能体：给上下文、定边界、设检查点，人工审核后再放行。"}]},
-   {title:"利用 AI 开发", courses:[
-    {slug:"scoping-ai-solutions",cn:"界定 AI 解决方案的范围",en:"Scoping AI Solutions",mins:"30 分钟",status:"todo",desc:"发现有价值的 AI 应用机会，并为选定场景制定解决方案计划。"},
-    {slug:"evaluating-ai-apps",cn:"评估 AI 应用",en:"Evaluating AI Applications",mins:"70 分钟",status:"todo",desc:"构建有代表性的评估、诊断失败原因、防止质量退化。"},
-    {slug:"design-build-agentic-systems",cn:"设计与构建智能体系统",en:"Design and Build Agentic Systems",mins:"110 分钟",status:"todo",desc:"设计可靠的智能体：角色清晰、工具使用可控、任务交接安全。"},
-    {slug:"build-with-rag",cn:"利用 RAG 进行开发",en:"Build with RAG",mins:"100 分钟",status:"todo",desc:"构建检索流水线，并评估生成答案的质量。"},
-    {slug:"optimizing-ai-performance",cn:"优化 AI 应用性能",en:"Optimize AI Application Performance",mins:"30 分钟",status:"todo",desc:"依据生产数据平衡质量、延迟、吞吐量、可靠性与成本。"}]},
-   {title:"Codex", courses:[
-    {slug:"codex-intro",cn:"Codex 入门",en:"Codex Intro",mins:"80 分钟",status:"todo",desc:"界定仓库编程任务的范围、验证代码更改、为审核提供明确依据。"},
-    {slug:"scaling-codex-workflows",cn:"扩展 Codex 工作流",en:"Scaling Codex Workflows",mins:"90 分钟",status:"todo",desc:"把有效的 Codex 实践转化为可重复的团队工作流并建立监督机制。"},
-    {slug:"scaling-codex-governance",cn:"规模化应用 Codex",en:"Scaling Codex with Governance",mins:"100 分钟",status:"todo",desc:"协调并行的 Codex 工作流、管理治理工作、安全地整合输出成果。"}]},
-   {title:"引领与教学", courses:[
-    {slug:"ai-leadership",cn:"AI 领导力",en:"AI Leadership",mins:"180 分钟",status:"todo",desc:"确定业务优先事项、推动共识、起草涵盖治理与路线图的 AI 战略。"},
-    {slug:"ai-for-educators",cn:"面向教育工作者的 AI",en:"AI for Educators",mins:"45 分钟",status:"todo",desc:"编写教案、设计活动与测评，并根据学习目标审核输出内容。"},
-    {slug:"ai-for-students",cn:"面向大学生的 AI",en:"AI for College Students",mins:"45 分钟",status:"todo",desc:"制定学习计划、协作与写作、准备申请和面试，批判性审视 AI 回答。"}]}
-  ]},
-anthropic: { name:"Claude Academy", short:"Anthropic", home:"https://academy.claude.com/",
-  cats:[
-   {title:"基础", courses:[
-    {slug:"claude-101",cn:"Claude 101",en:"Claude 101",mins:"自学",status:"todo",desc:"日常使用 Claude 的基本功：提问、Projects、Artifacts 与 Skills。"},
-    {slug:"claude-platform-101",cn:"Claude Platform 101",en:"Claude Platform 101",mins:"自学",status:"todo",desc:"Claude 平台总览——官方暂无繁中版的一门。"},
-    {slug:"claude-cowork-intro",cn:"Claude Cowork 简介",en:"Introduction to Claude Cowork",mins:"自学",status:"todo",desc:"Claude Cowork 入门介绍。"}]},
-   {title:"Claude Code", courses:[
-    {slug:"claude-code-101",cn:"Claude Code 101",en:"Claude Code 101",mins:"约 1.5 小时",status:"todo",desc:"Claude Code 是什么、智能体循环如何工作、日常编码工作流。"},
-    {slug:"claude-code-in-action",cn:"Claude Code 实战",en:"Claude Code in Action",mins:"9 课 · 约 1 小时",status:"doing",progress:11,desc:"驾驭长会话、写 Claude 真正照做的 CLAUDE.md、钩子与权限模式、验证无人值守的运行。"}]},
-   {title:"智能体与协议", courses:[
-    {slug:"intro-agent-skills",cn:"代理技能简介",en:"Introduction to agent skills",mins:"自学",status:"todo",desc:"Agent Skills 的概念与用法：把重复流程打包成可复用的技能。"},
-    {slug:"intro-subagents",cn:"子代理入门",en:"Introduction to subagents",mins:"自学",status:"todo",desc:"子代理的概念与用法入门。"},
-    {slug:"intro-mcp",cn:"MCP 简介",en:"Introduction to MCP",mins:"自学",status:"todo",desc:"模型上下文协议（MCP）入门。"},
-    {slug:"mcp-advanced",cn:"MCP 进阶主题",en:"MCP: Advanced Topics",mins:"自学",status:"todo",desc:"MCP 进阶：采样、通知与传输等主题。"}]},
-   {title:"API 开发", courses:[
-    {slug:"building-with-claude-api",cn:"Claude API 开发",en:"Building with the Claude API",mins:"自学",status:"todo",desc:"使用 Claude API 构建应用。"}]}
-  ]}
-};
-
-var PILL = {done:["done","已完成"], doing:["doing","翻译中"], todo:["todo","待翻译"]};
 var activeRole = "all";
-
-function allCourses(a){var r=[];CATALOG[a].cats.forEach(function(c){c.courses.forEach(function(x){x.cat=c.title;r.push(x)})});return r}
-function card(a,c){
-  var p=PILL[c.status];
-  var bar = c.progress!=null ? '<div class="bar"><i style="width:'+c.progress+'%"></i></div>' : '';
-  return '<a class="card" href="#/'+a+'/'+c.slug+'"><div class="brand">'+CATALOG[a].short.toUpperCase()+' · '+c.cat+'</div><h3>'+c.cn+'</h3><p>'+c.desc+'</p><div class="meta"><span>'+c.mins+'</span><span class="pill '+p[0]+'">'+p[1]+'</span></div>'+bar+'</a>';
-}
-function grid(a,list){return '<div class="grid">'+list.map(function(c){return card(a,c)}).join("")+'</div>'}
 
 function renderTreeCards(role){
   return FDE_TREE.filter(function(b){
@@ -261,7 +203,7 @@ function renderTreeCards(role){
   }).map(function(b){
     var nodes = b.nodes.map(function(n){return '<span>'+n+'</span>'}).join("");
     var res = b.resources.map(function(r){
-      return '<a class="res-item" href="'+r.href+'"'+(r.href.indexOf('http')===0?' target="_blank" rel="noopener"':'')+'><span class="src src-'+r.src+'">'+r.srcLabel+'</span><span class="res-title">'+r.title+'</span><span class="pill '+r.pill[0]+'">'+r.pill[1]+'</span></a>';
+      return '<a class="res-item" href="'+r.href+'"'+(r.href.indexOf('http')===0?' target="_blank" rel="noopener noreferrer"':'')+'><span class="src src-'+r.src+'">'+r.srcLabel+'</span><span class="res-title">'+r.title+'</span><span class="pill '+r.pill[0]+'">'+r.pill[1]+'</span></a>';
     }).join("");
     return '<div class="branch"><div class="branch-top"><span class="bnum">'+b.num+'</span><span class="bstage">'+b.stage+'</span><span class="role-tag '+b.roleCls+'">'+b.role+'</span></div><h3>'+b.title+'</h3><div class="goal">'+b.goal+'</div><div class="nodes">'+nodes+'</div><div class="res-list">'+res+'</div></div>';
   }).join("");
@@ -295,17 +237,17 @@ function home(){
 
   h+='<div class="sec-head"><div><div class="sec-title">方向三 · 技术研习</div><div class="sec-sub">边学边记的学习现场：只记验证过的结论和真实的取舍，没跑通的标「研习中」</div></div></div>';
   h+='<div class="grid-3">';
-  h+='<a class="card" href="#/tech"><div class="brand">研习笔记</div><h3>智能体应用架构</h3><p>通用模型 + RAG + MCP + Skill：现阶段不需要后训练，以及规则、审批、审计、评测四件配套。</p><div class="meta"><span>架构结论</span><span class="pill orig">原创</span></div></a>';
-  h+='<a class="card" href="#/tech"><div class="brand">研习中</div><h3>数据库故障智能诊断</h3><p>核心业务数据库（如 Oracle 11g）频繁死锁：确定性监控与规则告警在先，大模型只做解释与对话式健康检查。</p><div class="meta"><span>只读 · 白名单 · 人工批准</span><span class="pill doing">研习中</span></div></a>';
-  h+='<a class="card" href="#/tech"><div class="brand">研习中</div><h3>本地大模型部署与量化</h3><p>数据不出内网的硬约束下，DGX Spark 与昇腾 910B 双卡怎么选，W4A8 / W8A8 量化怎么核实。</p><div class="meta"><span>硬件选型 · 量化取舍</span><span class="pill doing">研习中</span></div></a>';
+  h+='<a class="card" href="#/tech"><div class="brand">研习笔记</div><h3>智能体应用架构</h3><p>通用模型 + RAG + MCP + Skill：现阶段不需要后训练，以及规则、审批、审计、评测、结构化输出五件配套。</p><div class="meta"><span>架构结论</span><span class="pill orig">原创</span></div></a>';
+  h+='<a class="card" href="#/tech"><div class="brand">研习中</div><h3>数据库故障智能诊断</h3><p>核心业务数据库（如 Oracle 11g）频繁死锁：四层设计草案，确定性监控与规则告警在先，只读白名单 MCP 诊断。</p><div class="meta"><span>只读 · 白名单 · 人工批准</span><span class="pill doing">研习中</span></div></a>';
+  h+='<a class="card" href="#/tech"><div class="brand">研习中</div><h3>本地大模型部署与量化</h3><p>数据不出内网的硬约束下，DGX Spark 与昇腾 910B 双卡怎么选，W4A8 / W8A8 量化怎么核实与评测。</p><div class="meta"><span>硬件选型 · 量化取舍</span><span class="pill doing">研习中</span></div></a>';
   h+='</div>';
 
   h+='<div class="sec-head"><div><div class="sec-title">方向四 · 官方课程</div><div class="sec-sub">只放值得关注的官方课程链接，向官方体系学习，不翻译、不搬运</div></div></div>';
   h+='<div class="grid-3">';
-  h+='<a class="card" href="https://anthropic-partners.skilljar.com/path/claude-fde" target="_blank" rel="noopener"><div class="brand">ANTHROPIC PARTNER ACADEMY</div><h3>Claude FDE 路径</h3><p>含 Delivery Methodology 与 Driving Enterprise Adoption 两门交付课，方向二的主要学习源。</p><div class="meta"><span>交付方法</span><span class="pill ext">官方站</span></div></a>';
-  h+='<a class="card" href="https://learn.palantir.com/" target="_blank" rel="noopener"><div class="brand">PALANTIR LEARN</div><h3>Palantir FDE 技术栈</h3><p>FDE 模式源头厂商的官方学习站，Foundry + AIP 角色路径与三级认证。</p><div class="meta"><span>交付方法</span><span class="pill ext">官方站</span></div></a>';
-  h+='<a class="card" href="https://academy.openai.com/home/courses/agents-and-workflows-y0qoc" target="_blank" rel="noopener"><div class="brand">OPENAI ACADEMY</div><h3>Agents and Workflows</h3><p>把结构化任务委派给智能体：给上下文、定边界、设检查点，方向三架构结论的官方对照。</p><div class="meta"><span>智能体与工作流</span><span class="pill ext">官方站</span></div></a>';
-  h+='<a class="card" href="https://academy.claude.com/courses/claude-code-in-action" target="_blank" rel="noopener"><div class="brand">CLAUDE ACADEMY</div><h3>Claude Code in Action</h3><p>驾驭长会话、CLAUDE.md、钩子与权限模式，现场构建的基本功。</p><div class="meta"><span>现场构建</span><span class="pill ext">官方站</span></div></a>';
+  h+='<a class="card" href="https://anthropic-partners.skilljar.com/path/claude-fde" target="_blank" rel="noopener noreferrer"><div class="brand">ANTHROPIC PARTNER ACADEMY</div><h3>Claude FDE 路径</h3><p>含 Delivery Methodology 与 Driving Enterprise Adoption 两门交付课，方向二的主要学习源。</p><div class="meta"><span>交付方法</span><span class="pill ext">官方站</span></div></a>';
+  h+='<a class="card" href="https://learn.palantir.com/" target="_blank" rel="noopener noreferrer"><div class="brand">PALANTIR LEARN</div><h3>Palantir FDE 技术栈</h3><p>FDE 模式源头厂商的官方学习站，Foundry + AIP 角色路径与三级认证。</p><div class="meta"><span>交付方法</span><span class="pill ext">官方站</span></div></a>';
+  h+='<a class="card" href="https://academy.openai.com/home/courses/agents-and-workflows-y0qoc" target="_blank" rel="noopener noreferrer"><div class="brand">OPENAI ACADEMY</div><h3>Agents and Workflows</h3><p>把结构化任务委派给智能体：给上下文、定边界、设检查点，方向三架构结论的官方对照。</p><div class="meta"><span>智能体与工作流</span><span class="pill ext">官方站</span></div></a>';
+  h+='<a class="card" href="https://academy.claude.com/courses/claude-code-in-action" target="_blank" rel="noopener noreferrer"><div class="brand">CLAUDE ACADEMY</div><h3>Claude Code in Action</h3><p>驾驭长会话、CLAUDE.md、钩子与权限模式，现场构建的基本功。</p><div class="meta"><span>现场构建</span><span class="pill ext">官方站</span></div></a>';
   h+='<a class="card" href="#/courses"><div class="brand">本站精选</div><h3>全部关注课程</h3><p>按四个方向精选的官方课程链接清单，含评估、RAG 与范围界定等对口课。</p><div class="meta"><span>精选链接</span><span class="pill orig">本站</span></div></a>';
   h+='</div></div>';
   return h;
@@ -316,13 +258,6 @@ function fdeSection(){
   h+='<div class="cat-title">专题子页</div>'+fdePageCards();
   h+='<div class="cat-title">对应能力树</div><div class="tree-grid">'+renderTreeCards("all")+'</div></div>';
   return h;
-}
-
-function section(a){
-  var A=CATALOG[a];
-  var h='<div class="page-head"><h1>'+A.name+'</h1><p>'+(a==="openai"?"官方只有英文版，本站按 FDE 优先级逐步精译。":"官方已有繁体中文版，本站提供简体中文版；Anthropic Partner Academy 的《Claude FDE》路径见源站清单。")+'</p></div><div class="wrap">';
-  A.cats.forEach(function(c){ h+='<div class="cat-title">'+c.title+'</div>'+grid(a,c.courses); });
-  return h+'</div>';
 }
 
 function bindHomeEvents(){
@@ -336,27 +271,196 @@ function bindHomeEvents(){
   });
 }
 
-function rewriteLinks(root){
+function escapeHtml(str){
+  return String(str)
+    .replace(/&/g,"&amp;")
+    .replace(/</g,"&lt;")
+    .replace(/>/g,"&gt;")
+    .replace(/"/g,"&quot;")
+    .replace(/'/g,"&#39;");
+}
+
+function sanitizeHref(href){
+  var h = String(href || "").trim();
+  if(/^(https?:|mailto:|#)/i.test(h)) return h;
+  if(/^[a-z][a-z0-9+.-]*:/i.test(h)) return "#";
+  return h;
+}
+
+function renderInline(text){
+  var codeSlots = [];
+  var out = text.replace(/`([^`]+)`/g, function(_, code){
+    var idx = codeSlots.length;
+    codeSlots.push("<code>"+code+"</code>");
+    return "\u0000IC"+idx+"\u0000";
+  });
+  out = out.replace(/\[([^\]]+)\]\(([^)]+)\)/g, function(_, label, url){
+    return '<a href="'+sanitizeHref(url)+'">'+label+'</a>';
+  });
+  out = out.replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>");
+  out = out.replace(/(^|[^*])\*([^*]+)\*(?!\*)/g, "$1<em>$2</em>");
+  out = out.replace(/\u0000IC(\d+)\u0000/g, function(_, i){ return codeSlots[Number(i)]; });
+  return out;
+}
+
+function fallbackMarkdown(md){
+  var src = String(md || "").replace(/\r\n?/g, "\n");
+  var fenceSlots = [];
+  src = src.replace(/```([a-zA-Z0-9_-]*)\n([\s\S]*?)```/g, function(_, lang, code){
+    var idx = fenceSlots.length;
+    var cls = lang ? ' class="language-'+escapeHtml(lang)+'"' : "";
+    fenceSlots.push("<pre><code"+cls+">"+escapeHtml(code.replace(/\n$/,""))+"</code></pre>");
+    return "\n\u0000FC"+idx+"\u0000\n";
+  });
+
+  var lines = src.split("\n");
+  var html = [];
+  var i = 0;
+
+  function isTableSep(line){
+    return /^\s*\|?(\s*:?-{3,}:?\s*\|)+\s*:?-{3,}:?\s*\|?\s*$/.test(line);
+  }
+  function splitCells(line){
+    var s = line.trim().replace(/^\|/,"").replace(/\|$/,"");
+    return s.split("|").map(function(c){ return renderInline(escapeHtml(c.trim())); });
+  }
+
+  while(i < lines.length){
+    var line = lines[i];
+    var trimmed = line.trim();
+    if(!trimmed){ i++; continue; }
+
+    var fcMatch = trimmed.match(/^\u0000FC(\d+)\u0000$/);
+    if(fcMatch){
+      html.push(fenceSlots[Number(fcMatch[1])]);
+      i++;
+      continue;
+    }
+
+    if(/^(-{3,}|\*{3,}|_{3,})$/.test(trimmed)){
+      html.push("<hr>");
+      i++;
+      continue;
+    }
+
+    var hMatch = line.match(/^(#{1,6})\s+(.+)$/);
+    if(hMatch){
+      var lvl = hMatch[1].length;
+      html.push("<h"+lvl+">"+renderInline(escapeHtml(hMatch[2].trim()))+"</h"+lvl+">");
+      i++;
+      continue;
+    }
+
+    if(/^>\s?/.test(trimmed)){
+      var bq = [];
+      while(i < lines.length && /^>\s?/.test(lines[i].trim())){
+        bq.push(renderInline(escapeHtml(lines[i].trim().replace(/^>\s?/,""))));
+        i++;
+      }
+      html.push("<blockquote><p>"+bq.join("<br>")+"</p></blockquote>");
+      continue;
+    }
+
+    if(line.indexOf("|") !== -1 && i + 1 < lines.length && isTableSep(lines[i+1])){
+      var headers = splitCells(line);
+      i += 2;
+      var rows = [];
+      while(i < lines.length && lines[i].trim() && lines[i].indexOf("|") !== -1){
+        rows.push(splitCells(lines[i]));
+        i++;
+      }
+      var thead = "<thead><tr>"+headers.map(function(c){return "<th>"+c+"</th>"}).join("")+"</tr></thead>";
+      var tbody = "<tbody>"+rows.map(function(r){
+        return "<tr>"+r.map(function(c){return "<td>"+c+"</td>"}).join("")+"</tr>";
+      }).join("")+"</tbody>";
+      html.push("<table>"+thead+tbody+"</table>");
+      continue;
+    }
+
+    if(/^\s*[-*]\s+/.test(line)){
+      var uitems = [];
+      while(i < lines.length && /^\s*[-*]\s+/.test(lines[i])){
+        var item = lines[i].replace(/^\s*[-*]\s+/,"");
+        var task = item.match(/^\[([ xX])\]\s+(.*)$/);
+        if(task){
+          var chk = task[1].toLowerCase()==="x" ? " checked" : "";
+          uitems.push('<li><input type="checkbox" disabled'+chk+'> '+renderInline(escapeHtml(task[2]))+"</li>");
+        } else {
+          uitems.push("<li>"+renderInline(escapeHtml(item))+"</li>");
+        }
+        i++;
+      }
+      html.push("<ul>"+uitems.join("")+"</ul>");
+      continue;
+    }
+
+    if(/^\s*\d+\.\s+/.test(line)){
+      var oitems = [];
+      while(i < lines.length && /^\s*\d+\.\s+/.test(lines[i])){
+        oitems.push("<li>"+renderInline(escapeHtml(lines[i].replace(/^\s*\d+\.\s+/,"")))+"</li>");
+        i++;
+      }
+      html.push("<ol>"+oitems.join("")+"</ol>");
+      continue;
+    }
+
+    var para = [];
+    while(i < lines.length){
+      var cur = lines[i];
+      var ct = cur.trim();
+      if(!ct || /^\u0000FC\d+\u0000$/.test(ct) || /^#{1,6}\s+/.test(cur) || /^>\s?/.test(ct) || /^(-{3,}|\*{3,}|_{3,})$/.test(ct) || /^\s*[-*]\s+/.test(cur) || /^\s*\d+\.\s+/.test(cur)) break;
+      if(cur.indexOf("|") !== -1 && i + 1 < lines.length && isTableSep(lines[i+1])) break;
+      para.push(renderInline(escapeHtml(ct)));
+      i++;
+    }
+    if(para.length) html.push("<p>"+para.join("<br>")+"</p>");
+  }
+
+  return html.join("\n");
+}
+
+function parseMarkdown(md){
+  if(typeof window !== "undefined" && window.marked && typeof window.marked.parse === "function"){
+    return window.marked.parse(md);
+  }
+  return fallbackMarkdown(md);
+}
+
+function resolveDocHref(href, currentDocPath){
+  var raw = String(href || "").trim();
+  if(!raw) return {href:raw, external:false};
+  if(/^#\//.test(raw) || /^#/.test(raw) || /^mailto:/i.test(raw)){
+    return {href:raw, external:false};
+  }
+  if(/^https?:\/\//i.test(raw)){
+    return {href:raw, external:true};
+  }
+  if(/^[a-z][a-z0-9+.-]*:/i.test(raw)){
+    return {href:"#", external:false};
+  }
+  var baseUrl = new URL(currentDocPath || "README.md", "https://site.local/");
+  var resolved = new URL(raw, baseUrl);
+  var p = resolved.pathname.replace(/^\/+/, "");
+  var hash = resolved.hash || "";
+  if(p === "" || p === "README.md") return {href:"#/" + hash, external:false};
+  if(p === "fde/README.md") return {href:"#/fde" + hash, external:false};
+  if(/\.md$/i.test(p)) return {href:"#/" + p.replace(/\.md$/i, "") + hash, external:false};
+  return {href:raw, external:false};
+}
+
+function rewriteLinks(root, currentDocPath){
   root.querySelectorAll("a[href]").forEach(function(el){
-    var href=el.getAttribute("href");
-    if(/^(https?:|mailto:|#\/)/.test(href)) return;
-    if(href==="README.md"||href==="/"){el.setAttribute("href","#/");return}
-    if(href==="guide.md"){el.setAttribute("href","#/guide");return}
-    if(href==="glossary.md"){el.setAttribute("href","#/glossary");return}
-    if(href==="catalog.md"){el.setAttribute("href","#/catalog");return}
-    if(href==="fde/README.md"||href==="fde.md"){el.setAttribute("href","#/fde");return}
-    if(/^(openai|anthropic)\/README\.md$/.test(href)){el.setAttribute("href","#/"+href.split("/")[0]);return}
-    if(/\.md$/.test(href)){el.setAttribute("href","#/"+href.replace(/\.md$/,""));return}
+    var res = resolveDocHref(el.getAttribute("href"), currentDocPath);
+    el.setAttribute("href", res.href);
+    if(res.external){
+      el.setAttribute("target","_blank");
+      el.setAttribute("rel","noopener noreferrer");
+    }
   });
 }
 
 function crumbFor(path){
   var parts=path.split("/");
-  if(parts.length===2 && CATALOG[parts[0]]){
-    var cs=allCourses(parts[0]).filter(function(c){return c.slug===parts[1]});
-    var cn=cs.length?cs[0].cn:parts[1];
-    return '<div class="crumb"><a href="#/">首页</a> / <a href="#/'+parts[0]+'">'+CATALOG[parts[0]].name+'</a> / '+cn+'</div>';
-  }
   if(parts.length===2 && parts[0]==="fde"){
     var fp=FDE_PAGES.filter(function(p){return p.slug===parts[1]});
     var title=fp.length?fp[0].title:parts[1];
@@ -365,32 +469,40 @@ function crumbFor(path){
   if(path==="courses") return '<div class="crumb"><a href="#/">首页</a> / 官方课程</div>';
   if(path==="tech") return '<div class="crumb"><a href="#/">首页</a> / 技术研习</div>';
   if(path==="catalog") return '<div class="crumb"><a href="#/">首页</a> / 源站清单</div>';
-  if(path==="guide") return '<div class="crumb"><a href="#/">首页</a> / 翻译规范</div>';
-  if(path==="glossary") return '<div class="crumb"><a href="#/">首页</a> / 术语表</div>';
   return "";
 }
 
 function render(){
   var app=document.getElementById("app");
-  var path=(location.hash||"#/").replace(/^#\/?/,"").replace(/\/$/,"");
-  if(path==="tree") path="";
+  var rawHash=(location.hash||"#/").replace(/^#\/?/,"");
+  var path=rawHash.split("#")[0].replace(/\/$/,"");
+  if(path==="tree" || path==="README") path="";
+  if(path==="fde/README") path="fde";
   document.querySelectorAll(".nav a.link[data-nav]").forEach(function(el){
     var k=el.getAttribute("data-nav");
-    var on = (k==="home" && path==="")
-      || (k==="fde/playbook" && path==="fde/playbook")
+    var on = (k==="fde/playbook" && path==="fde/playbook")
       || (k==="fde" && (path==="fde" || (path.indexOf("fde/")===0 && path!=="fde/playbook")))
-      || (k!=="home" && k!=="fde" && k!=="fde/playbook" && (path===k || path.indexOf(k+"/")===0));
+      || (k!=="fde" && k!=="fde/playbook" && (path===k || path.indexOf(k+"/")===0));
     el.classList.toggle("on", on);
   });
   window.scrollTo(0,0);
   if(path===""){app.innerHTML=home();bindHomeEvents();return}
   if(path==="fde"){app.innerHTML=fdeSection();return}
-  if(path==="openai"||path==="anthropic"){app.innerHTML=section(path);return}
   app.innerHTML='<div class="loading">加载中…</div>';
-  fetch(path+".md").then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(md){
-    app.innerHTML=crumbFor(path)+'<div class="lesson">'+marked.parse(md)+'</div>';
-    rewriteLinks(app);
-  }).catch(function(){app.innerHTML='<div class="loading">页面不存在或加载失败。<a href="#/" style="color:var(--accent)">回到首页</a></div>'});
+  var docPath = path+".md";
+  fetch(docPath).then(function(r){
+    if(!r.ok) throw new Error("HTTP "+r.status);
+    return r.text();
+  }).then(function(md){
+    try{
+      app.innerHTML=crumbFor(path)+'<div class="lesson">'+parseMarkdown(md)+'</div>';
+      rewriteLinks(app, docPath);
+    }catch(err){
+      app.innerHTML='<div class="loading">页面渲染异常，请稍后重试。<a href="#/" style="color:var(--accent)">回到首页</a></div>';
+    }
+  }).catch(function(){
+    app.innerHTML='<div class="loading">页面不存在或文档加载失败。<a href="#/" style="color:var(--accent)">回到首页</a></div>';
+  });
 }
 window.addEventListener("hashchange",render);
 render();

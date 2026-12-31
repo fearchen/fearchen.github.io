@@ -46,4 +46,4 @@ Palantir 在 2000 年代为情报机构客户首创这一模式：客户说不�
 
 ---
 
-下一篇：[实战工作台：集成商版 FDE 与五场景工作卡](fde/playbook.md) · 返回 [FDE 专题总览](fde/README.md)
+下一篇：[实战工作台：集成商版 FDE 与五场景工作卡](playbook.md) · 返回 [FDE 专题总览](README.md)
