@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>前线部署 · FDE 研习与实战</title>
-<meta name="description" content="以 FDE（前线部署工程师）干活的能力树为主线，串联 Palantir、Anthropic、OpenAI 官方课程与真实场景工作卡。">
+<title>智馗 · 信息化运维的 AI 咨询与交付</title>
+<meta name="description" content="智馗专捉系统里的鬼：bug、漏洞、数据库死锁、半夜的告警。信息化运维的 AI 咨询与交付——咨询定方向，驻场保落地，持续运维保长效。">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 :root{--ink:#1C1B1A;--muted:#5C574E;--faint:#8A8478;--line:#ECE8E0;--accent:#C2540A;--accent-bg:#FDF0E4;--bg:#FAF9F6;--card:#fff;--echo:#1D5C63;--echo-bg:#E6F2F3;--delta:#8C3B08;--delta-bg:#FDF0E4}
@@ -128,23 +128,24 @@ footer a:hover{color:var(--ink)}
 </head>
 <body>
 <div class="nav"><div class="nav-in">
-<a class="logo" href="#/">前线部署<em>·FDE</em></a>
-<a class="link" data-nav="home" href="#/">能力树</a>
-<a class="link" data-nav="fde" href="#/fde">FDE 专题</a>
+<a class="logo" href="#/">智馗<em> · 专捉系统里的鬼</em></a>
+<a class="link" data-nav="home" href="#/">首页</a>
+<a class="link" data-nav="fde" href="#/fde/playbook">五场景</a>
+<a class="link" data-nav="fde" href="#/fde">交付方法</a>
 <a class="link" data-nav="openai" href="#/openai">OpenAI</a>
 <a class="link" data-nav="anthropic" href="#/anthropic">Anthropic</a>
 <a class="link" data-nav="catalog" href="#/catalog">源站清单</a>
 <a class="link hideS" data-nav="guide" href="#/guide">规范</a>
 <a class="link hideS" data-nav="glossary" href="#/glossary">术语</a>
-<div class="right"><a class="link hideS" href="https://github.com/fearchen/fearchen.github.io" target="_blank" rel="noopener">GitHub</a><a class="btn" href="#/fde/model">FDE 方法论</a></div>
+<div class="right"><a class="link hideS" href="https://github.com/fearchen/fearchen.github.io" target="_blank" rel="noopener">GitHub</a><a class="btn" href="#/fde/playbook">五场景工作卡</a></div>
 </div></div>
 
 <main id="app"></main>
 
 <footer><div class="cols">
-<div><b>前线部署 · FDE 研习与实战</b><br>个人学习与非官方翻译笔记，仅供学习交流，请勿商用。<br>各官方课程内容版权归原作者及所属机构所有，译文与原文不一致时以原文为准。</div>
+<div><b>智馗 · 信息化运维的 AI 咨询与交付</b><br>专捉系统里的鬼——咨询定方向，驻场保落地，持续运维保长效。<br>站内课程译文为非官方翻译笔记，仅供学习交流；官方课程内容版权归原作者及所属机构所有，译文与原文不一致时以原文为准。</div>
 <div><b>官方知识源</b><br><a href="https://learn.palantir.com/" target="_blank" rel="noopener">Palantir Learn</a><br><a href="https://academy.claude.com/" target="_blank" rel="noopener">Claude Academy</a> / <a href="https://anthropic-partners.skilljar.com/path/claude-fde" target="_blank" rel="noopener">Anthropic FDE</a><br><a href="https://academy.openai.com/" target="_blank" rel="noopener">OpenAI Academy</a></div>
-<div><b>本站</b><br><a href="#/fde">FDE 专题</a><br><a href="#/catalog">源站清单</a><br><a href="#/guide">翻译规范</a> · <a href="#/glossary">术语表</a><br><a href="https://fearchen.github.io/blog/">原博客（运维笔记）</a></div>
+<div><b>本站</b><br><a href="#/fde/playbook">五场景工作卡</a><br><a href="#/fde">交付方法：FDE 专题</a><br><a href="#/catalog">源站清单</a><br><a href="#/guide">翻译规范</a> · <a href="#/glossary">术语表</a><br><a href="https://fearchen.github.io/blog/">原博客（运维笔记）</a></div>
 </div></footer>
 
 <script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
@@ -281,15 +282,31 @@ function home(){
     ["anthropic",allCourses("anthropic").filter(function(c){return c.slug==="claude-code-in-action"})[0]],
     ["openai",allCourses("openai").filter(function(c){return c.slug==="agents-and-workflows"})[0]]
   ];
-  var h='<div class="hero"><span class="kicker">FDE · Forward Deployed Engineer</span><h1>像前线部署工程师一样，<br>把 AI 落到<span class="hl">真实业务</span>里</h1><p>以 Palantir「定题—构建—见效—回流」为主线，串联 Palantir、Anthropic 与 OpenAI 官方课程，沉淀可复用的现场交付方法论与场景工作卡。</p><div class="hero-cta"><a class="btn" href="#tree" onclick="var el=document.getElementById(\'tree\');if(el){el.scrollIntoView({behavior:\'smooth\'});return false;}">看 FDE 能力树</a><a class="btn btn-ghost" href="#/fde/model">读 FDE 方法论</a><a class="btn btn-ghost" href="#/fde/playbook">五场景工作卡</a></div><div class="stats"><div class="stat"><b>4</b><span>FDE 核心能力支线</span></div><div class="stat"><b>3</b><span>官方知识源</span></div><div class="stat"><b>5</b><span>真实场景工作卡</span></div><div class="stat"><b>2</b><span>精译推进中</span></div></div></div>';
+  var h='<div class="hero"><span class="kicker">智馗 · 信息化运维的 AI 咨询与交付</span><h1>专捉系统里的<span class="hl">鬼</span></h1><p>系统出事，靠人盯、靠经验、靠半夜爬起来查日志——这是大多数单位信息化运维的现状。智馗专捉系统里的鬼：bug、漏洞、数据库死锁、半夜的告警。我们先诊断场景、规划路径，再以驻场方式把智能体、知识库和自动化工作流建到你的系统里，本地部署、数据不出内网。每一个场景都以可验收的结果交付——不卖报告，不卖概念，只对运维结果负责。</p><div class="hero-cta"><a class="btn" href="#/fde/playbook">看五场景工作卡</a><a class="btn btn-ghost" href="#/fde/model">交付方法：FDE</a><a class="btn btn-ghost" href="#tree" onclick="var el=document.getElementById(\'tree\');if(el){el.scrollIntoView({behavior:\'smooth\'});return false;}">能力底座</a></div><div class="stats"><div class="stat"><b>5</b><span>真实场景工作卡</span></div><div class="stat"><b>3</b><span>条服务线</span></div><div class="stat"><b>内网</b><span>本地部署 · 数据不出内网</span></div><div class="stat"><b>3</b><span>官方知识源支撑</span></div></div></div>';
 
-  h+='<div class="wrap" id="tree">';
-  h+='<div class="sec-head"><div><div class="sec-title">FDE 干活的能力树</div><div class="sec-sub">按「Echo 定题推动 + Delta 现场构建」拆解，每条支线直接挂接站内方法论与三家官方核心课</div></div><div class="filters"><button class="ftab'+(activeRole==="all"?" on":"")+'" data-role="all">全部（4 支线）</button><button class="ftab'+(activeRole==="echo"?" on":"")+'" data-role="echo">Echo · 定题与推动</button><button class="ftab'+(activeRole==="delta"?" on":"")+'" data-role="delta">Delta · 现场构建</button></div></div>';
+  h+='<div class="wrap">';
+  h+='<div class="sec-head"><div><div class="sec-title">三条服务线</div><div class="sec-sub">咨询定方向，驻场保落地，持续运维保长效</div></div></div>';
+  h+='<div class="grid-3">';
+  h+='<div class="card"><div class="brand">服务线一 · 咨询</div><h3>运维诊断与场景规划</h3><p>嵌进现场看真实系统与数据，把运维痛点收敛成可衡量的场景与试点范围，先算清值不值得做、从哪下手。</p><div class="meta"><span>定题 · 范围 · 验收口径</span></div></div>';
+  h+='<div class="card"><div class="brand">服务线二 · 交付</div><h3>FDE 式驻场交付</h3><p>以驻场方式把智能体、知识库与自动化工作流建到你的系统里，本地部署、数据不出内网，按可验收的结果交付。</p><div class="meta"><span>构建 · 联调 · 上线见效</span></div></div>';
+  h+='<div class="card"><div class="brand">服务线三 · 长效</div><h3>持续运维与优化</h3><p>上线后陪跑优化：告警分级、处置复盘、知识库更新、评测防退化，让系统越用越稳。</p><div class="meta"><span>陪跑 · 复盘 · 回流沉淀</span></div></div>';
+  h+='</div>';
+
+  h+='<div class="sec-head"><div><div class="sec-title">五场景工作卡</div><div class="sec-sub">来自医院数据中心与安全集成项目的真实场景，每张卡含问题定义、干系人、输入数据、构建物与验收口径</div></div></div>';
+  h+='<div class="grid">';
+  h+='<a class="card" href="#/fde/playbook"><div class="brand">场景一</div><h3>OA 审批自动下发</h3><p>审批通过自动下发零信任与堡垒机权限，有效期与应用范围受控，不再靠人手工开通。</p><div class="meta"><span>审批 → 集成平台 → 权限下发</span><span class="pill orig">原创</span></div></a>';
+  h+='<a class="card" href="#/fde/playbook"><div class="brand">场景二</div><h3>运维访问审计</h3><p>谁、何时、能登哪些资产、实际登了哪些、在服务器上做了什么，全程可查可追溯。</p><div class="meta"><span>堡垒机 × 日志审计</span><span class="pill orig">原创</span></div></a>';
+  h+='<a class="card" href="#/fde/playbook"><div class="brand">场景三</div><h3>安全事件处置</h3><p>多源日志与告警汇聚态势感知中枢，联动处置、企业微信推送，形成处置闭环。</p><div class="meta"><span>态势感知 · 联动处置</span><span class="pill orig">原创</span></div></a>';
+  h+='<a class="card" href="#/fde/playbook"><div class="brand">场景四</div><h3>漏洞管理闭环</h3><p>漏洞发现、分级派单、修复复扫，整个闭环有据可查、结果可验收。</p><div class="meta"><span>发现 → 派单 → 复扫</span><span class="pill orig">原创</span></div></a>';
+  h+='<a class="card" href="#/fde/playbook"><div class="brand">场景五</div><h3>跨境访问核查</h3><p>跨境访问流量监测与核查，异常访问可定位、可追溯。</p><div class="meta"><span>流量监测 · 核查追溯</span><span class="pill orig">原创</span></div></a>';
+  h+='</div>';
+
+  h+='<div class="sec-head"><div><div class="sec-title">交付方法：FDE 前线部署</div><div class="sec-sub">FDE 是智馗的交付方法——嵌进客户组织，在真实系统上构建，对一个业务结果负责</div></div></div>';
+  h+=fdePageCards();
+
+  h+='<div class="sec-head" id="tree"><div><div class="sec-title">能力底座：FDE 能力树</div><div class="sec-sub">按「Echo 定题推动 + Delta 现场构建」拆解，每条支线直接挂接站内方法论与三家官方核心课</div></div><div class="filters"><button class="ftab'+(activeRole==="all"?" on":"")+'" data-role="all">全部（4 支线）</button><button class="ftab'+(activeRole==="echo"?" on":"")+'" data-role="echo">Echo · 定题与推动</button><button class="ftab'+(activeRole==="delta"?" on":"")+'" data-role="delta">Delta · 现场构建</button></div></div>';
   h+='<div class="loop"><span class="step"><i>01</i> 嵌入</span><span class="arr">→</span><span class="step"><i>02</i> 定题（Echo）</span><span class="arr">→</span><span class="step"><i>03</i> 构建（Delta）</span><span class="arr">→</span><span class="step"><i>04</i> 上线见效</span><span class="arr">→</span><span class="step"><i>05</i> 提炼回流</span></div>';
   h+='<div class="tree-grid" id="tree-grid">'+renderTreeCards(activeRole)+'</div>';
-
-  h+='<div class="sec-head"><div><div class="sec-title">FDE 实战工作台</div><div class="sec-sub">本站原创整理的方法论、医院集成五场景工作卡与三家资源对照</div></div></div>';
-  h+=fdePageCards();
 
   h+='<div class="sec-head"><div><div class="sec-title">正在精译的核心课</div><div class="sec-sub">优先攻克最贴近 Delta 现场交付与 Agent 工作流的官方课</div></div></div>';
   h+='<div class="grid-2">'+doing.map(function(f){return card(f[0],f[1])}).join("")+'</div>';
@@ -304,7 +321,7 @@ function home(){
 }
 
 function fdeSection(){
-  var h='<div class="page-head"><h1>FDE 专题（前线部署工程师）</h1><p>把 Palantir 首创的 Forward Deployed Engineer 工作模式拆成方法论、真实项目场景工作卡与三家官方学习对照，持续迭代。</p></div><div class="wrap">';
+  var h='<div class="page-head"><h1>交付方法：FDE 前线部署</h1><p>FDE（Forward Deployed Engineer，前线部署工程师）是智馗的交付方法：嵌进客户组织，在真实系统和真实数据上构建，对一个业务结果负责，并把现场经验回流成可复用的资产。</p></div><div class="wrap">';
   h+='<div class="cat-title">专题子页</div>'+fdePageCards();
   h+='<div class="cat-title">对应能力树</div><div class="tree-grid">'+renderTreeCards("all")+'</div></div>';
   return h;
