@@ -132,16 +132,16 @@ footer a:hover{color:var(--ink)}
 <a class="link" data-nav="fde" href="#/fde/playbook">场景交付</a>
 <a class="link" data-nav="fde" href="#/fde">交付方法</a>
 <a class="link" data-nav="tech" href="#/tech">技术研习</a>
-<a class="link" data-nav="catalog" href="#/catalog">官方课程</a>
+<a class="link" data-nav="courses" href="#/courses">官方课程</a>
 
 </div></div>
 
 <main id="app"></main>
 
 <footer><div class="cols">
-<div><b>智馗 · 信息化运维的 AI 咨询与交付</b><br>咨询定方向，驻场保落地，持续运维保长效。<br>站内课程译文为非官方翻译笔记，仅供学习交流；官方课程内容版权归原作者及所属机构所有，译文与原文不一致时以原文为准。</div>
+<div><b>智馗 · 信息化运维的 AI 咨询与交付</b><br>咨询定方向，驻场保落地，持续运维保长效。<br>官方课程链接均指向原站，内容版权归原作者及所属机构所有。</div>
 <div><b>官方知识源</b><br><a href="https://learn.palantir.com/" target="_blank" rel="noopener">Palantir Learn</a><br><a href="https://academy.claude.com/" target="_blank" rel="noopener">Claude Academy</a> / <a href="https://anthropic-partners.skilljar.com/path/claude-fde" target="_blank" rel="noopener">Anthropic FDE</a><br><a href="https://academy.openai.com/" target="_blank" rel="noopener">OpenAI Academy</a></div>
-<div><b>本站方向</b><br><a href="#/fde/playbook">场景交付</a><br><a href="#/fde">交付方法：FDE 专题</a><br><a href="#/tech">技术研习</a><br><a href="#/catalog">官方课程与源站清单</a><br><a href="#/guide">翻译规范</a> · <a href="#/glossary">术语表</a><br><a href="https://fearchen.github.io/blog/">原博客（运维笔记）</a><br><a href="https://github.com/fearchen/fearchen.github.io" target="_blank" rel="noopener">GitHub</a></div>
+<div><b>本站方向</b><br><a href="#/fde/playbook">场景交付</a><br><a href="#/fde">交付方法：FDE 专题</a><br><a href="#/tech">技术研习</a><br><a href="#/courses">官方课程</a><br><a href="https://fearchen.github.io/blog/">原博客（运维笔记）</a><br><a href="https://github.com/fearchen/fearchen.github.io" target="_blank" rel="noopener">GitHub</a></div>
 </div></footer>
 
 <script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
@@ -154,7 +154,7 @@ var FDE_TREE = [
     nodes:["需求收敛","干系人对齐","成功口径与 ROI","30 天试点设计","分阶段推广"],
     resources:[
       {src:"site",srcLabel:"本站",title:"FDE 方法论与角色模型（Dev / Delta / Echo）",href:"#/fde/model",pill:["orig","原创"]},
-      {src:"openai",srcLabel:"OpenAI",title:"界定 AI 解决方案的范围（Scope AI Solutions）",href:"#/openai/scoping-ai-solutions",pill:["todo","待精研"]},
+      {src:"openai",srcLabel:"OpenAI",title:"界定 AI 解决方案的范围（Scope AI Solutions）",href:"https://academy.openai.com/",pill:["ext","官方课"]},
       {src:"anthropic",srcLabel:"Anthropic",title:"Delivery Methodology（FDE 交付方法论）",href:"#/fde/resources",pill:["ext","目录已录"]},
       {src:"anthropic",srcLabel:"Anthropic",title:"Driving Enterprise Adoption of Claude（推动企业采用）",href:"#/fde/resources",pill:["ext","目录已录"]}
     ]
@@ -165,10 +165,10 @@ var FDE_TREE = [
     goal:"在客户真实环境写生产级代码，把业务拆解为有边界、带人工检查点、可控的智能体工作流。",
     nodes:["Agent 循环与边界","人工审核检查点","长会话与编码工作流","多 Agent 协同","团队级扩展"],
     resources:[
-      {src:"openai",srcLabel:"OpenAI",title:"智能体与工作流（Agents and Workflows）",href:"#/openai/agents-and-workflows",pill:["doing","翻译中 2/17"]},
-      {src:"anthropic",srcLabel:"Anthropic",title:"Claude Code 实战（Claude Code in Action）",href:"#/anthropic/claude-code-in-action",pill:["doing","翻译中 1/9"]},
-      {src:"openai",srcLabel:"OpenAI",title:"设计与构建智能体系统（Agentic Systems）",href:"#/openai/design-build-agentic-systems",pill:["todo","待精研"]},
-      {src:"openai",srcLabel:"OpenAI",title:"Codex 入门与团队规模化（Codex 系列）",href:"#/openai/codex-intro",pill:["todo","待精研"]}
+      {src:"openai",srcLabel:"OpenAI",title:"智能体与工作流（Agents and Workflows）",href:"https://academy.openai.com/home/courses/agents-and-workflows-y0qoc",pill:["ext","官方课"]},
+      {src:"anthropic",srcLabel:"Anthropic",title:"Claude Code 实战（Claude Code in Action）",href:"https://academy.claude.com/courses/claude-code-in-action",pill:["ext","官方课"]},
+      {src:"openai",srcLabel:"OpenAI",title:"设计与构建智能体系统（Agentic Systems）",href:"https://academy.openai.com/",pill:["ext","官方课"]},
+      {src:"openai",srcLabel:"OpenAI",title:"Codex 入门与团队规模化（Codex 系列）",href:"https://academy.openai.com/",pill:["ext","官方课"]}
     ]
   },
   {
@@ -177,8 +177,8 @@ var FDE_TREE = [
     goal:"打通客户既有数据、安全/业务设备与大模型工具调用层，让 AI 真正接进生产环境。",
     nodes:["Ontology 本体建模","数据管道","MCP 协议","Agent Skills / Subagents","多产品联动编排"],
     resources:[
-      {src:"anthropic",srcLabel:"Anthropic",title:"MCP 简介与进阶主题（Model Context Protocol）",href:"#/anthropic/intro-mcp",pill:["todo","待精研"]},
-      {src:"anthropic",srcLabel:"Anthropic",title:"代理技能简介（Agent Skills）与子代理入门",href:"#/anthropic/intro-agent-skills",pill:["todo","待精研"]},
+      {src:"anthropic",srcLabel:"Anthropic",title:"MCP 简介与进阶主题（Model Context Protocol）",href:"https://academy.claude.com/courses",pill:["ext","官方课"]},
+      {src:"anthropic",srcLabel:"Anthropic",title:"代理技能简介（Agent Skills）与子代理入门",href:"https://academy.claude.com/courses",pill:["ext","官方课"]},
       {src:"palantir",srcLabel:"Palantir",title:"Palantir Learn：Data Engineer / App Dev / AIP",href:"#/fde/resources",pill:["ext","目录已录"]},
       {src:"site",srcLabel:"本站",title:"医院集成五场景联动架构（安全与网络底座）",href:"#/fde/playbook",pill:["orig","原创"]}
     ]
@@ -189,9 +189,9 @@ var FDE_TREE = [
     goal:"上线量业务结果、防止质量退化，并把单客户做法沉淀成下一家可直接复用的场景资产。",
     nodes:["自动化 Evals","RAG 质量调优","延迟/成本权衡","验收口径","方案资产回流"],
     resources:[
-      {src:"openai",srcLabel:"OpenAI",title:"评估 AI 应用（Evaluate AI Applications）",href:"#/openai/evaluating-ai-apps",pill:["todo","待精研"]},
-      {src:"openai",srcLabel:"OpenAI",title:"利用 RAG 进行开发（Build with RAG）",href:"#/openai/build-with-rag",pill:["todo","待精研"]},
-      {src:"openai",srcLabel:"OpenAI",title:"优化 AI 应用性能（Optimize Performance）",href:"#/openai/optimizing-ai-performance",pill:["todo","待精研"]},
+      {src:"openai",srcLabel:"OpenAI",title:"评估 AI 应用（Evaluate AI Applications）",href:"https://academy.openai.com/",pill:["ext","官方课"]},
+      {src:"openai",srcLabel:"OpenAI",title:"利用 RAG 进行开发（Build with RAG）",href:"https://academy.openai.com/",pill:["ext","官方课"]},
+      {src:"openai",srcLabel:"OpenAI",title:"优化 AI 应用性能（Optimize Performance）",href:"https://academy.openai.com/",pill:["ext","官方课"]},
       {src:"site",srcLabel:"本站",title:"五场景验收口径、交付物与回流资产清单",href:"#/fde/playbook",pill:["orig","原创"]}
     ]
   }
@@ -261,7 +261,7 @@ function renderTreeCards(role){
   }).map(function(b){
     var nodes = b.nodes.map(function(n){return '<span>'+n+'</span>'}).join("");
     var res = b.resources.map(function(r){
-      return '<a class="res-item" href="'+r.href+'"><span class="src src-'+r.src+'">'+r.srcLabel+'</span><span class="res-title">'+r.title+'</span><span class="pill '+r.pill[0]+'">'+r.pill[1]+'</span></a>';
+      return '<a class="res-item" href="'+r.href+'"'+(r.href.indexOf('http')===0?' target="_blank" rel="noopener"':'')+'><span class="src src-'+r.src+'">'+r.srcLabel+'</span><span class="res-title">'+r.title+'</span><span class="pill '+r.pill[0]+'">'+r.pill[1]+'</span></a>';
     }).join("");
     return '<div class="branch"><div class="branch-top"><span class="bnum">'+b.num+'</span><span class="bstage">'+b.stage+'</span><span class="role-tag '+b.roleCls+'">'+b.role+'</span></div><h3>'+b.title+'</h3><div class="goal">'+b.goal+'</div><div class="nodes">'+nodes+'</div><div class="res-list">'+res+'</div></div>';
   }).join("");
@@ -274,11 +274,7 @@ function fdePageCards(){
 }
 
 function home(){
-  var doing=[
-    ["anthropic",allCourses("anthropic").filter(function(c){return c.slug==="claude-code-in-action"})[0]],
-    ["openai",allCourses("openai").filter(function(c){return c.slug==="agents-and-workflows"})[0]]
-  ];
-  var h='<div class="hero"><span class="kicker">智馗 · 边学习，边展示</span><h1>信息化运维的 <span class="hl">AI</span> 咨询与交付</h1><p>这是智馗的学习与展示站：围绕信息化运维的 AI 咨询与交付，边学习、边把知识点摆出来——真实场景工作卡、FDE 交付方法、技术研习笔记与官方课程精译。咨询定方向，驻场保落地，持续运维保长效；方法从现场来，知识往现场去。</p><div class="hero-cta"><a class="btn" href="#/fde/playbook">场景交付</a><a class="btn btn-ghost" href="#/fde/model">交付方法</a><a class="btn btn-ghost" href="#/tech">技术研习</a><a class="btn btn-ghost" href="#/catalog">官方课程</a></div><div class="stats"><div class="stat"><b>4</b><span>个方向</span></div><div class="stat"><b>5</b><span>真实场景工作卡</span></div><div class="stat"><b>内网</b><span>本地部署 · 数据不出内网</span></div><div class="stat"><b>3</b><span>官方知识源</span></div></div></div>';
+  var h='<div class="hero"><span class="kicker">智馗 · 边学习，边展示</span><h1>信息化运维的 <span class="hl">AI</span> 咨询与交付</h1><p>这是智馗的学习与展示站：围绕信息化运维的 AI 咨询与交付，边学习、边把知识点摆出来——真实场景工作卡、FDE 交付方法、技术研习笔记与值得关注的官方课程。咨询定方向，驻场保落地，持续运维保长效；方法从现场来，知识往现场去。</p><div class="hero-cta"><a class="btn" href="#/fde/playbook">场景交付</a><a class="btn btn-ghost" href="#/fde/model">交付方法</a><a class="btn btn-ghost" href="#/tech">技术研习</a><a class="btn btn-ghost" href="#/courses">官方课程</a></div><div class="stats"><div class="stat"><b>4</b><span>个方向</span></div><div class="stat"><b>5</b><span>真实场景工作卡</span></div><div class="stat"><b>内网</b><span>本地部署 · 数据不出内网</span></div><div class="stat"><b>3</b><span>官方知识源</span></div></div></div>';
 
   h+='<div class="wrap">';
   h+='<div class="sec-head"><div><div class="sec-title">方向一 · 场景交付</div><div class="sec-sub">来自医院数据中心与安全集成项目的真实场景，每张卡含问题定义、干系人、输入数据、构建物与验收口径</div></div></div>';
@@ -304,14 +300,13 @@ function home(){
   h+='<a class="card" href="#/tech"><div class="brand">研习中</div><h3>本地大模型部署与量化</h3><p>数据不出内网的硬约束下，DGX Spark 与昇腾 910B 双卡怎么选，W4A8 / W8A8 量化怎么核实。</p><div class="meta"><span>硬件选型 · 量化取舍</span><span class="pill doing">研习中</span></div></a>';
   h+='</div>';
 
-  h+='<div class="sec-head"><div><div class="sec-title">方向四 · 官方课程</div><div class="sec-sub">向官方体系学习，精译与清单即是学习路径的展示</div></div></div>';
-  h+='<div class="cat-title">正在精译的核心课</div>';
-  h+='<div class="grid-2">'+doing.map(function(f){return card(f[0],f[1])}).join("")+'</div>';
-  h+='<div class="cat-title">三大官方知识源索引</div>';
+  h+='<div class="sec-head"><div><div class="sec-title">方向四 · 官方课程</div><div class="sec-sub">只放值得关注的官方课程链接，向官方体系学习，不翻译、不搬运</div></div></div>';
   h+='<div class="grid-3">';
-  h+='<a class="card" href="#/openai"><div class="brand">OPENAI ACADEMY</div><h3>OpenAI 官方课程</h3><p>收录 14 门（原站 15 门，纯英文），覆盖智能体、范围界定、评估、RAG 与 Codex 规模化。</p><div class="meta"><span>235 子课时</span><span class="pill doing">1 门翻译中</span></div></a>';
-  h+='<a class="card" href="#/anthropic"><div class="brand">CLAUDE ACADEMY & PARTNER FDE</div><h3>Anthropic 官方课程</h3><p>主站收录 10 门（原站 29 门），另收录 Partner Academy《Claude FDE》11 门专属路径。</p><div class="meta"><span>含 2 门 FDE 交付课</span><span class="pill doing">1 门翻译中</span></div></a>';
-  h+='<a class="card" href="#/catalog"><div class="brand">PALANTIR LEARN</div><h3>Palantir FDE 技术栈</h3><p>Foundry + AIP 角色学习路径（Data Engineer / App Dev / AI Engineer）、三级认证与 AI FDE 文档。</p><div class="meta"><span>FDE 模式源头</span><span class="pill ext">目录已收录</span></div></a>';
+  h+='<a class="card" href="https://anthropic-partners.skilljar.com/path/claude-fde" target="_blank" rel="noopener"><div class="brand">ANTHROPIC PARTNER ACADEMY</div><h3>Claude FDE 路径</h3><p>含 Delivery Methodology 与 Driving Enterprise Adoption 两门交付课，方向二的主要学习源。</p><div class="meta"><span>交付方法</span><span class="pill ext">官方站</span></div></a>';
+  h+='<a class="card" href="https://learn.palantir.com/" target="_blank" rel="noopener"><div class="brand">PALANTIR LEARN</div><h3>Palantir FDE 技术栈</h3><p>FDE 模式源头厂商的官方学习站，Foundry + AIP 角色路径与三级认证。</p><div class="meta"><span>交付方法</span><span class="pill ext">官方站</span></div></a>';
+  h+='<a class="card" href="https://academy.openai.com/home/courses/agents-and-workflows-y0qoc" target="_blank" rel="noopener"><div class="brand">OPENAI ACADEMY</div><h3>Agents and Workflows</h3><p>把结构化任务委派给智能体：给上下文、定边界、设检查点，方向三架构结论的官方对照。</p><div class="meta"><span>智能体与工作流</span><span class="pill ext">官方站</span></div></a>';
+  h+='<a class="card" href="https://academy.claude.com/courses/claude-code-in-action" target="_blank" rel="noopener"><div class="brand">CLAUDE ACADEMY</div><h3>Claude Code in Action</h3><p>驾驭长会话、CLAUDE.md、钩子与权限模式，现场构建的基本功。</p><div class="meta"><span>现场构建</span><span class="pill ext">官方站</span></div></a>';
+  h+='<a class="card" href="#/courses"><div class="brand">本站精选</div><h3>全部关注课程</h3><p>按四个方向精选的官方课程链接清单，含评估、RAG 与范围界定等对口课。</p><div class="meta"><span>精选链接</span><span class="pill orig">本站</span></div></a>';
   h+='</div></div>';
   return h;
 }
@@ -367,6 +362,7 @@ function crumbFor(path){
     var title=fp.length?fp[0].title:parts[1];
     return '<div class="crumb"><a href="#/">首页</a> / <a href="#/fde">FDE 专题</a> / '+title+'</div>';
   }
+  if(path==="courses") return '<div class="crumb"><a href="#/">首页</a> / 官方课程</div>';
   if(path==="tech") return '<div class="crumb"><a href="#/">首页</a> / 技术研习</div>';
   if(path==="catalog") return '<div class="crumb"><a href="#/">首页</a> / 源站清单</div>';
   if(path==="guide") return '<div class="crumb"><a href="#/">首页</a> / 翻译规范</div>';
