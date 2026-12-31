@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>智馗 · 信息化运维的 AI 咨询与交付</title>
-<meta name="description" content="智馗专捉系统里的鬼：bug、漏洞、数据库死锁、半夜的告警。信息化运维的 AI 咨询与交付——咨询定方向，驻场保落地，持续运维保长效。">
+<meta name="description" content="信息化运维的 AI 咨询与交付：运维诊断与场景规划、FDE 式驻场交付、持续运维与优化。咨询定方向，驻场保落地，持续运维保长效。">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 :root{--ink:#1C1B1A;--muted:#5C574E;--faint:#8A8478;--line:#ECE8E0;--accent:#C2540A;--accent-bg:#FDF0E4;--bg:#FAF9F6;--card:#fff;--echo:#1D5C63;--echo-bg:#E6F2F3;--delta:#8C3B08;--delta-bg:#FDF0E4}
@@ -128,7 +128,7 @@ footer a:hover{color:var(--ink)}
 </head>
 <body>
 <div class="nav"><div class="nav-in">
-<a class="logo" href="#/">智馗<em> · 专捉系统里的鬼</em></a>
+<a class="logo" href="#/">智馗<em> · AI 咨询与交付</em></a>
 <a class="link" data-nav="home" href="#/">首页</a>
 <a class="link" data-nav="fde" href="#/fde/playbook">五场景</a>
 <a class="link" data-nav="fde" href="#/fde">交付方法</a>
@@ -143,7 +143,7 @@ footer a:hover{color:var(--ink)}
 <main id="app"></main>
 
 <footer><div class="cols">
-<div><b>智馗 · 信息化运维的 AI 咨询与交付</b><br>专捉系统里的鬼——咨询定方向，驻场保落地，持续运维保长效。<br>站内课程译文为非官方翻译笔记，仅供学习交流；官方课程内容版权归原作者及所属机构所有，译文与原文不一致时以原文为准。</div>
+<div><b>智馗 · 信息化运维的 AI 咨询与交付</b><br>咨询定方向，驻场保落地，持续运维保长效。<br>站内课程译文为非官方翻译笔记，仅供学习交流；官方课程内容版权归原作者及所属机构所有，译文与原文不一致时以原文为准。</div>
 <div><b>官方知识源</b><br><a href="https://learn.palantir.com/" target="_blank" rel="noopener">Palantir Learn</a><br><a href="https://academy.claude.com/" target="_blank" rel="noopener">Claude Academy</a> / <a href="https://anthropic-partners.skilljar.com/path/claude-fde" target="_blank" rel="noopener">Anthropic FDE</a><br><a href="https://academy.openai.com/" target="_blank" rel="noopener">OpenAI Academy</a></div>
 <div><b>本站</b><br><a href="#/fde/playbook">五场景工作卡</a><br><a href="#/fde">交付方法：FDE 专题</a><br><a href="#/catalog">源站清单</a><br><a href="#/guide">翻译规范</a> · <a href="#/glossary">术语表</a><br><a href="https://fearchen.github.io/blog/">原博客（运维笔记）</a></div>
 </div></footer>
@@ -282,7 +282,7 @@ function home(){
     ["anthropic",allCourses("anthropic").filter(function(c){return c.slug==="claude-code-in-action"})[0]],
     ["openai",allCourses("openai").filter(function(c){return c.slug==="agents-and-workflows"})[0]]
   ];
-  var h='<div class="hero"><span class="kicker">智馗 · 信息化运维的 AI 咨询与交付</span><h1>专捉系统里的<span class="hl">鬼</span></h1><p>系统出事，靠人盯、靠经验、靠半夜爬起来查日志——这是大多数单位信息化运维的现状。智馗专捉系统里的鬼：bug、漏洞、数据库死锁、半夜的告警。我们先诊断场景、规划路径，再以驻场方式把智能体、知识库和自动化工作流建到你的系统里，本地部署、数据不出内网。每一个场景都以可验收的结果交付——不卖报告，不卖概念，只对运维结果负责。</p><div class="hero-cta"><a class="btn" href="#/fde/playbook">看五场景工作卡</a><a class="btn btn-ghost" href="#/fde/model">交付方法：FDE</a><a class="btn btn-ghost" href="#tree" onclick="var el=document.getElementById(\'tree\');if(el){el.scrollIntoView({behavior:\'smooth\'});return false;}">能力底座</a></div><div class="stats"><div class="stat"><b>5</b><span>真实场景工作卡</span></div><div class="stat"><b>3</b><span>条服务线</span></div><div class="stat"><b>内网</b><span>本地部署 · 数据不出内网</span></div><div class="stat"><b>3</b><span>官方知识源支撑</span></div></div></div>';
+  var h='<div class="hero"><span class="kicker">智馗</span><h1>信息化运维的 <span class="hl">AI</span> 咨询与交付</h1><p>系统出事，靠人盯、靠经验、靠半夜爬起来查日志——这是大多数单位信息化运维的现状。bug、漏洞、数据库死锁、半夜的告警，靠人肉盯防终有漏网。我们先诊断场景、规划路径，再以驻场方式把智能体、知识库和自动化工作流建到你的系统里，本地部署、数据不出内网。每一个场景都以可验收的结果交付——不卖报告，不卖概念，只对运维结果负责。</p><div class="hero-cta"><a class="btn" href="#/fde/playbook">看五场景工作卡</a><a class="btn btn-ghost" href="#/fde/model">交付方法：FDE</a><a class="btn btn-ghost" href="#tree" onclick="var el=document.getElementById(\'tree\');if(el){el.scrollIntoView({behavior:\'smooth\'});return false;}">能力底座</a></div><div class="stats"><div class="stat"><b>5</b><span>真实场景工作卡</span></div><div class="stat"><b>3</b><span>条服务线</span></div><div class="stat"><b>内网</b><span>本地部署 · 数据不出内网</span></div><div class="stat"><b>3</b><span>官方知识源支撑</span></div></div></div>';
 
   h+='<div class="wrap">';
   h+='<div class="sec-head"><div><div class="sec-title">三条服务线</div><div class="sec-sub">咨询定方向，驻场保落地，持续运维保长效</div></div></div>';
